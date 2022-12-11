@@ -17,9 +17,9 @@ INFINITASの「全画面表示の最適化を無効にする」が有効にな�
 
 ![property](https://user-images.githubusercontent.com/20245808/206909128-f8cf09dd-9e80-4b8c-b782-32ff08f8fd02.png)
 
-C:\Games\beatmania IIDX INFINITAS\game\app\bm2dx.exe
+C:\Games\beatmania IIDX INFINITAS\game\app\\**bm2dx.exe**
 
-C:\Games\beatmania IIDX INFINITAS\launcher\modules\bm2dx_er.exe
+C:\Games\beatmania IIDX INFINITAS\launcher\modules\\**bm2dx_er.exe**
 
 **両方の**実行ファイルを右クリックメニューからプロパティを開いて
 
