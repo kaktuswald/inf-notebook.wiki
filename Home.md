@@ -15,7 +15,13 @@ zipファイルをダウンロードして、解凍してください。
 # ☆ お気をつけください
 INFINITASの「全画面表示の最適化を無効にする」が有効になっていると**正常に動作しません**。
 
-実行ファイルのbm2dx_er.exeの右クリックメニューからプロパティを開いて
+![property](https://user-images.githubusercontent.com/20245808/206909128-f8cf09dd-9e80-4b8c-b782-32ff08f8fd02.png)
+
+C:\Games\beatmania IIDX INFINITAS\game\app\bm2dx.exe
+
+C:\Games\beatmania IIDX INFINITAS\launcher\modules\bm2dx_er.exe
+
+**両方の**実行ファイルを右クリックメニューからプロパティを開いて
 
 「互換性」タブの「全画面表示の最適化を無効にする」チェックを外してください。
 
