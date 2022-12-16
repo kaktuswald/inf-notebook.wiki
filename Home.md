@@ -2,7 +2,7 @@
 beatmaniaIIDX INFINITASのリザルト画像をファイルに保存します。
 
 # ☆ インストール
-[inf-notebook-v0.1.3.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.1.3.0/inf-notebook-v0.1.3.0.zip)
+[inf-notebook-v0.1.4.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.1.4.0/inf-notebook-v0.1.4.0.zip)
 
 zipファイルをダウンロードして、解凍してください。
 
