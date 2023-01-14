@@ -1,6 +1,6 @@
 # ☆ inf-notebook とは
 beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していくツールです。
-![メイン](https://user-images.githubusercontent.com/20245808/212464738-d2c9acff-e47a-4e1e-b2a4-3c03ae1fb097.png)
+![メイン](https://user-images.githubusercontent.com/20245808/212466554-b72bfdc7-a406-466a-aaf4-94ccb294c82e.png)
 
 # ☆ インストール
 [inf-notebook-v0.3.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.3.0.0/inf-notebook-v0.3.0.0.zip)
@@ -29,6 +29,14 @@ C:\Games\beatmania IIDX INFINITAS\launcher\modules\\**bm2dx_er.exe**
 
 # ☆ 使い方
 inf-notebookを起動した状態で、INFINITASをプレイしてください。
+
+***
+INFINITASが起動直後のローディング中・選曲画面・リザルト画面のときに
+
+inf-notebookはINFINITASを見つけることができます。
+
+inf-notebookがINFINITASを見つけると、「INFINITASを見つけました」とウィンドウに表示します。
+***
 
 リザルトをすぐ閉じずに、**1秒くらいは表示させ**続けてください。
 
