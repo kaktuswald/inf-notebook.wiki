@@ -6,13 +6,12 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 ***
 **>> [inf-notebook-v0.4.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.4.0.0/inf-notebook-v0.4.0.0.zip) <<**
 
-
 zipファイルをダウンロードして、解凍してください。
 
 解凍ファイルの中のinf-notebook.exeをダブルクリックして、起動してください。
-* プレイ履歴を見られるようになりました
-
 ***
+
+* プレイ履歴を見られるようになりました
 
 プレイ履歴は更新したときか完走したときに記録します。更新なく途中落ちしたときは記録しません。
 
