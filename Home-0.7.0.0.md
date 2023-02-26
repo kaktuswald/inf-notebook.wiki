@@ -67,6 +67,7 @@ CtrlキーやShiftキーを使って複数のリザルトを選択して、ツ�
 
 ## ☆☆ 曲検索タブ
 ![曲検索](https://user-images.githubusercontent.com/20245808/212465248-692e0e38-b936-48d4-9ba2-7cf79c7e1a90.png)
+
 ![曲削除](https://user-images.githubusercontent.com/20245808/221151837-d022c8fe-9590-44dd-900f-3a7959f25c1f.png)
 ![レコード削除](https://user-images.githubusercontent.com/20245808/221151842-8851f34e-af48-4794-b127-06cf433086b1.png)
 
