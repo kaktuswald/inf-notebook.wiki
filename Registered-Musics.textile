@@ -127,6 +127,7 @@ Boomy and The Boost
 Bounce Bounce Bounce
 Boundary
 Bow shock!!
+Brave Spirits
 Brazilian Fire
 Breaking the ground
 BroGamer
@@ -241,6 +242,7 @@ ECHIDNA
 EDEN
 ELECTRIC MASSIVE DIVER
 EMPTY OF THE SKY
+EURO-ROMANCE
 EXE
 EXTREME MACH COLLIDER
 EXUSIA
@@ -256,6 +258,7 @@ Engraved Mark
 Erosion Mark
 Evans
 Everlasting Last
+Everlasting Resort
 Exchange Place
 Expanded !!
 Express Emotion
@@ -487,6 +490,7 @@ NEMESIS
 NEMESIS -gratitude remix- IIDX Edition
 NEO GENERATOR SEVEN
 NEW GENERATION -もう、お前しか見えない-
+NEW SENSATION -もう、あなたしか見えない-
 NEWALONE
 NITROUS CANNON
 NNRT
@@ -498,6 +502,7 @@ Neonlights
 Never Fade Away
 New Castle Legions
 New Decade IIDX Edition
+New Lights
 Next Level
 Night! Night! Night!
 Nightmare before oversleep
@@ -531,6 +536,7 @@ PENDUAL TALISMAN
 PLEASE DON'T GO
 POSSESSION
 PROMISE FOR LIFE
+PSYCHE PLANET-GT
 PUNISHER
 PUT YOUR FAITH IN ME(for beatmania II)
 Painful Fate
@@ -550,6 +556,7 @@ Psycho Sheep Riddim
 QUANTUM TELEPORTATION
 Quakes
 Queen Kaguya
+Queen's Tragedy
 Quick Silver
 Quickening
 R3
@@ -974,6 +981,7 @@ yellow head joe
 デンドロビウム
 トリカゴノ鳳凰
 ドッキン☆サマーあばんちゅーる
+ナイトシティー・アヴァンチュール
 ハリツヤランデヴー
 ハードベース・フェスタ
 バスルーム ロマンス
@@ -983,9 +991,11 @@ yellow head joe
 ビューティフルレシート
 ピアノ協奏曲第１番”蠍火”
 ベィスドロップ・フリークス
+マインド・ゲーム
 マチ子の唄
 ミストレス・アンに花束を
 ミッドナイト☆WAR
+ミッドナイト堕天使
 ミラージュ・レジデンス
 メイメツ、フラグメンツ
 ユミル
@@ -1032,6 +1042,7 @@ yellow head joe
 忍恋花
 恋する☆宇宙戦争っ！！
 恋はどう？モロ◎波動OK☆方程式!!
+恋は白帯、サンシロー
 打打打打打打打打打打
 抱きしめてモナムール
 旅人リラン
