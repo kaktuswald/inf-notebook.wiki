@@ -32,6 +32,7 @@ AA -rebuild-
 ABSOLUTE
 ACCELERATE
 ACT
+ADVANCE
 AFRO KNUCKLE
 AGAiN
 AGEHA
@@ -51,10 +52,12 @@ ASTRAL VOYAGE
 ATHER
 AVE DE RAPINA
 Abraxas
+Abyss
 Abyss -The Heavens Remix-
 Acid Pumper
 Acidiva 303
 Adularia
+Aegis
 Affection
 Afterimage d'automne
 Agnus Dei
@@ -130,6 +133,7 @@ Boundary
 Bow shock!!
 Brave Spirits
 Brazilian Fire
+Breaking Dawn feat. NO+CHIN, AYANO
 Breaking the ground
 BroGamer
 Broken
@@ -201,6 +205,7 @@ DEEP ROAR
 DESIRE
 DESTINY
 DIAMOND CROSSING
+DIAMOND JEALOUSY
 DIAVOLO
 DISAPPEAR feat. koyomin
 DM STAR～関西 energy style～
@@ -254,6 +259,7 @@ Elektrick U-Phoria
 Element of SPADA
 Elemental Creation
 Elisha
+Ember Lights
 Empathetic
 Energy Drive
 Engraved Mark
@@ -320,6 +326,7 @@ Gimme a Big Beat
 Giudecca
 Give Me Your Love
 Glorious Days
+Glory
 Go Ahead!!
 Godspeed
 Golden Palms
@@ -405,6 +412,7 @@ KHAMEN BREAK
 KILL EACH OTHER
 Kailua
 Keep it-秋葉工房mix-
+Kiss me all night long
 Kung-fu Empire
 L.F.O
 LA FESTA LA VITA!!
@@ -461,6 +469,7 @@ MAX LOVE
 MAXIVCORD
 MENDES
 MENTAL MELTDOWN
+METALLIC MIND
 MINT
 MIRACLE MEETS
 MOON
@@ -571,8 +580,10 @@ REMINISCENCE
 REPLAY
 RESONATE 1794
 REVOLVER
+RIDE ON THE LIGHT (HI GREAT MIX)
 RISE
 RISING FIRE HAWK
+RISLIM
 RISLIM -Remix-
 ROCK ME NOW
 ROTTERDAM SHOGUN
@@ -595,6 +606,7 @@ Red. by Full Metal Jacket
 Red. by Jack Trance
 Reflection Into the EDEN
 Reflux
+Regulus
 Rejection Girl
 Remain
 Ride To The Core
@@ -687,6 +699,7 @@ Special One
 Sphere
 Spica
 Spin the disc
+Spinning Around
 Star Trail
 Starry Night
 State Of The Art
@@ -747,6 +760,7 @@ This is Love
 Thor's Hammer
 Thunderbolt
 Time To Empress
+Time is money
 Time to Air
 Timepiece phase II
 Timepiece phase II (CN Ver.)
@@ -756,6 +770,7 @@ Todestrieb
 Tomorrow Perfume
 Too Late Snow
 Tori-no-kimochi
+ToyCube Pf.(RX-Ver.S.P.L.)
 Transport
 Trill auf G
 Triple Counter
@@ -769,8 +784,10 @@ Ubertreffen
 Ubiquitous Fantastic Ride
 Umbral
 Unbelief
+Under Construction
 Under the Sky
 Unicorn tail
+Urban Constellations
 V
 V2
 VALKYRIAS -英雄誕生-
@@ -797,6 +814,7 @@ WISH(EUROBEAT MIX)
 WOBBLE IMPACT
 WONDER WALKER
 Wanna Party?
+Warrior
 Watch Out Pt.2
 We're so Happy (P*Light Remix) IIDX ver.
 Welcome
@@ -879,6 +897,7 @@ lower world
 m1dy Deluxe
 m1dy Dynamic
 m1dy Festival
+madrugada
 memories
 minimalian
 mnemoniq
@@ -918,6 +937,7 @@ scar in the earth
 smile
 smooooch・∀・
 snow storm
+sometime
 spiral galaxy
 spiral galaxy -L.E.D. STYLE SPREADING PARTICLE BEAM MIX-
 squall
@@ -945,6 +965,7 @@ yellow head joe
 おおきなこえで
 おーまい！らぶりー！すうぃーてぃ！だーりん！
 お命ちょうDAI！901娘
+お米の美味しい炊き方、そしてお米を食べることによるその効果。
 お菓子の王国
 お願いアインシュタイン
 かずあそび
@@ -975,6 +996,7 @@ yellow head joe
 シムルグの目醒め
 シュッパツシンコウ・シサカンコ
 シュレーディンガーの猫
+セカンドピアス
 セピアの軌跡 ft. 天宮みや(少女フラクタル)
 セロトニン
 タシカナモノ
