@@ -21,6 +21,7 @@
 405nm (Ryu☆mix)
 5.1.1.
 50th Memorial Songs -Beginning Story-
+50th Memorial Songs -Flagship medley-
 50th Memorial Songs -The BEMANI History-
 50th Memorial Songs -二人の時 ～under the cherry blossoms～-
 532nm
@@ -42,6 +43,8 @@ AIR RAID FROM THA UNDAGROUND
 ALBA -黎明-
 ALBIDA
 ALFARSHEAR 双神威に廻る夢
+ALL I NEED YOUR LOVE
+ALL MY TURN -このターンに、オレの全てを賭ける-
 ALL RIGHT
 ANAGMA
 ANAGRAMS I to Y
@@ -64,6 +67,7 @@ Affection
 Afterimage d'automne
 Agnus Dei
 Air Bell
+All is Wrecked
 Almace
 Almagest
 Alpheratz
@@ -85,6 +89,7 @@ Around the Future
 Artist
 Ascalon
 AsiaN distractive
+Aublia
 Aurora
 BABY LOVE
 BALLAD FOR YOU～想いの雨～
@@ -101,6 +106,7 @@ BLUE MIRAGE
 BLUE STRAGGLER
 BLUST OF WIND
 BRAINSTORM
+BRAVE GLOW
 BRAVE OUT
 BREAK OVER
 BREATH
@@ -115,6 +121,7 @@ Back Spin Sweeper
 Backyard Stars
 Bad Maniacs
 Bad Routine
+Bahram Attack-猫叉Master Remix-
 Battle Train -IIDX Edition-
 Battleground
 Be A Star
@@ -132,6 +139,7 @@ Beyond The Seven
 Blaze it UP!
 Blind Justice ～Torn souls， Hurt Faiths ～
 Bloody Tears(IIDX EDITION)
+Blue Rain
 Blue Spring Express
 Blueberry Stream
 Boomy and The Boost
@@ -181,6 +189,7 @@ Change the World
 ChaserXX
 Chemical Cookie
 Chewingood!!!
+Chocolate Dancing
 Chocolate Planet
 Chrono Diver -PENDULUMs-
 Chronos
@@ -240,11 +249,13 @@ Devil's Gear
 Digital Skipper
 Digitank System
 Discloze
+Distress
 Divine Heaven
 Do What You Want
 Do it!! Do it!!
 DoLL
 Don't Stop!
+Don't be afraid myself
 Donkey Donk
 Double Loving Heart
 Dr. Chemical & Killing Machine
@@ -398,6 +409,7 @@ I am
 I know You know
 I will be back -オレは帰ってきた-
 I'm Screaming LOVE
+I'm so Happy
 ICARUS
 IDC feat.REVERBEE (Mo'Cuts Ver)
 IDOL syndrome.
@@ -418,6 +430,7 @@ In The Breeze
 In the Blackest Den
 Infinite cave
 Initiation
+Inner Spirit
 Insane Techniques
 Into The Sunlight
 Invitation from Mr.C
@@ -450,6 +463,7 @@ LEADING CYBER
 LESSON 5
 LETHEBOLG ～双神威に斬り咲けり～
 LIGHTNING STRIKES
+LIMITED
 LOST TECHNOLOGIE
 LOVE AGAIN TONIGHT～for Mellisa mix～
 LOVE IS ORANGE
@@ -472,6 +486,8 @@ Liberation
 Life Is A Game ft.DD"ナカタ"Metal
 Lift Us High
 Light My Fire
+Light Shine
+Light and Cyber…
 Like+it!
 Line 4 Ruin
 Linus
@@ -482,6 +498,7 @@ Lost wing at.0
 Love Again...
 Love Is Eternity
 Love Me Do
+Love km
 Lucy
 Ludus In Tenebris
 Luv 2 Feel Your Body
@@ -542,6 +559,7 @@ New Decade IIDX Edition
 New Lights
 Next Level
 Next Tales 2 Oath (IIDX 20th Anniv "Ring" Theme)
+Night sky
 Night! Night! Night!
 Nightmare before oversleep
 No Day But Today!
@@ -555,6 +573,7 @@ ONIGOROSHI
 OOO
 OTENAMI Hurricane
 OUTER LIMITS
+OUTER LIMITS ALTERNATIVE
 OUTER PLANETS
 OVER TIME
 OVER VOLTAGE
@@ -574,6 +593,7 @@ PARANOiA ～HADES～
 PATRIOTISM
 PENDUAL TALISMAN
 PLEASE DON'T GO
+POINT ZERO
 POSSESSION
 PROMISE FOR LIFE
 PSYCHE PLANET-GT
@@ -593,6 +613,7 @@ Praludium
 Primitive Vibes
 Programmed Sun
 Programmed Sun(xac Antarctic Ocean mix)
+Programmed World
 Proof of the existence
 Psycho Sheep Riddim
 QUANTUM TELEPORTATION
@@ -659,13 +680,18 @@ SAY BAY
 SCHWARZSCHILD FIELD
 SCREAM SQUAD
 SCREW // owo // SCREW
+SEITEN NO TERIYAKI
 SEQUENCE CAT
 SHADE
 SHELTER OF THE MIND
+SHIFT
 SHION
 SHOOTING STAR
+SIGMA
 SINOBUZ Fantasy
 SNOW
+SOLID STATE SQUAD
+SOLITON BEAM
 SOMETHING WONDERFUL
 SOUND OF GIALLARHORN
 SP-TRIP MACHINE(for beatmania II)
@@ -694,6 +720,7 @@ Scars of FAUNA
 Scharfrichter
 Scripted Connection⇒ A mix
 Scripted Connection⇒ H mix
+Scripted Connection⇒ N mix
 Seaside Labyrinth
 Second Heaven
 Seize the Day
@@ -734,6 +761,7 @@ Sphere
 Spica
 Spin the disc
 Spinning Around
+Squeeze
 Star Trail
 Starry Night
 State Of The Art
@@ -752,6 +780,7 @@ Sweet Sweet Magic
 Symmetry
 TECHNO Style Essentials
 TEXTURE
+THANK YOU FOR PLAYING
 THE BLACK KNIGHT
 THE CANNONBALLER
 THE DAY OF JUBILATIONS
@@ -761,6 +790,7 @@ THE DOOR INTO RAINBOW
 THE EARTH LIGHT
 THE FALLEN
 THE F∀UST
+THE LAST STRIKER
 THE SAFARI
 THE SHINING POLARIS
 THE SHINING POLARIS(kors k mix)
@@ -768,6 +798,7 @@ TITANS RETURN
 TOGAKUSHI
 TOMAHAWK
 TOXIC VIBRATION
+TRANOID
 TRIP MACHINE PhoeniX
 TRIUMPH
 TROOPERS
@@ -800,6 +831,7 @@ Time is money
 Time to Air
 Timepiece phase II
 Timepiece phase II (CN Ver.)
+To The Paradise
 To my star
 To the Future
 Todestrieb
@@ -811,13 +843,16 @@ Transport
 Trill auf G
 Triple Counter
 Tropical April
+True Blue
 Turii ～Panta rhei～
+Twelfth Style
 Twilight Warp
 UMMU
 UNDERWORLD HOLOGRAPHY
 UNITE THE HEART
 Ubertreffen
 Ubiquitous Fantastic Ride
+Uh-Oh
 Umbral
 Unbelief
 Under Construction
@@ -855,12 +890,14 @@ Warrior
 Watch Out Pt.2
 We're so Happy (P*Light Remix) IIDX ver.
 Welcome
+Wheel of Journey
 Why did you go away
 Wing of Hearts
 Winner's Proof ft. KANASA from bless4
 Wolf 1061
 Wonderland
 World Wide Love
+Wuv U
 X
 X-DEN
 XANADU OF TWO
@@ -869,6 +906,7 @@ XINOBIKILL
 Xepher
 Xperanza
 YAKSHA
+YELLOW FROG from Steel Chronicle
 Yabis Starlight
 Yellow Sketch(RX-Ver.S.P.L.)
 You'll say "Now!"
@@ -930,10 +968,12 @@ four pieces of heaven
 four-leaf
 garden
 gigadelic
+heaven above
 i feel ...
 illuminate
 in motion
 in my eyes
+in the Sky
 invoker
 jelly kiss
 lights
@@ -952,6 +992,7 @@ n'pa pa BBQ
 naughty girl@Queen's Palace
 neogenesis
 neu
+never…
 nostos
 one or eight
 oratio
@@ -1027,6 +1068,7 @@ yellow head joe
 ちらちら・はらはら
 とろぴかる倶楽部
 ぷろぐれっしぶ時空少女！うらしまたろ子ちゃん！
+まほろば
 めいさいアイドル☆あいむちゃん♪
 もっと！モット！ときめき feat. 松下
 アストライアの双皿
@@ -1128,6 +1170,7 @@ yellow head joe
 抱きしめてモナムール
 旅人リラン
 旋律のドグマ～Miserables～
+明鏡止水
 星をこの手に
 星屑ディスタンシア
 時空トラベローグ
@@ -1156,6 +1199,7 @@ yellow head joe
 焔極OVERKILL
 煉獄のエルフェリア
 爆ゼニ☆がってんワーカー
+牧神笛吹きて
 狂イ咲ケ焔ノ華
 獅子霞麗ノ舞
 疾風迅雷
@@ -1180,6 +1224,7 @@ yellow head joe
 蛇神
 表裏一体！？怪盗いいんちょの悩み
 衰色小町メランコリア
+走馬灯 -The Last Song-
 超!!遠距離らぶメ～ル
 超青少年ノ為ノ超多幸ナ超古典的超舞曲
 轟け！恋のビーンボール！！
