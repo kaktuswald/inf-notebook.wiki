@@ -1,3 +1,5 @@
+# OBSでの連携
+
 リザルト手帳で出力するファイルをOBSに利用することができます。
 
 ![OBSについて](https://user-images.githubusercontent.com/20245808/231674496-c977a8a7-eb41-4316-9a4d-0f8e238a095a.png)
@@ -8,18 +10,33 @@ OBSで「ブラウザ」ソースを追加してください。
 
 追加したソースのプロパティを開いて、「ローカルファイル」のチェックを入れて、目的のファイルを指定してください。
 
-![ソースのプロパティ](https://user-images.githubusercontent.com/20245808/231675636-0c717999-2b29-4a5a-8f94-8d056bc4e1ec.png)
+![プロパティ](https://user-images.githubusercontent.com/20245808/236614330-8f3984ff-1f0c-40c9-82e7-0aabe3173c62.png)
+
+カスタムCSSを使うこともできます。
+
+![プロパティ2](https://user-images.githubusercontent.com/20245808/236614334-4a8502b2-31b9-47a0-a168-9914f28097e8.png)
+
+# recent.html
+
+recent.htmlでは過去12時間のプレイ曲数とプレイした曲が表示できます。
+
+ただし途中落ちして更新もしなかったリザルトは対象としません。
+
+![Screenshot 2023-05-06 17-55-34](https://user-images.githubusercontent.com/20245808/236614123-4616026d-e593-4ea4-9350-56f0379a4674.png)
 
 ブラウザソースのデフォルトのサイズは800x600なので、必要に応じて高さを変更してください。
 
 高さを大きくすることで曲名をたくさん表示できるようになります。
 
-カスタムCSSを使うこともできます。
+プレイ曲数とプレイ曲目を違う場所に配置したい場合は、recent.htmlを表示するソースを複数作成してクロップ(トリミング)等してください。
 
-recent.htmlでは過去12時間のプレイ曲数とプレイした曲が表示できます。
-
-![Screenshot 2023-04-13 15-35-49](https://user-images.githubusercontent.com/20245808/231674505-b67b6ee2-d6ff-447f-b5fa-368535a82b3c.png)
+# summary.html
 
 summary.htmlでは統計データを表示できます。
 
-![Screenshot 2023-04-13 15-34-49](https://user-images.githubusercontent.com/20245808/231674513-229340a5-a1c4-4b91-9b7a-05a90c07c7e9.png)
+![Screenshot 2023-05-06 17-37-43](https://user-images.githubusercontent.com/20245808/236613337-5f4f8118-8d00-4815-978b-d31e93862211.png)
+
+出したいものを変更する場合はエクスポートウィンドウで表示したいものを選択して、作成されたCSSをブラウザソースのカスタムCSSにコピー＆ペーストしてください。
+
+![summary](https://user-images.githubusercontent.com/20245808/236613008-a483c2d2-a8e7-4faf-b424-b74caefc169d.png)
+
