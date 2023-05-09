@@ -30,6 +30,10 @@ recent.htmlでは過去12時間のプレイ曲数とプレイした曲が表示�
 
 プレイ曲数とプレイ曲目を違う場所に配置したい場合は、recent.htmlを表示するソースを複数作成してクロップ(トリミング)等してください。
 
+![recent](https://user-images.githubusercontent.com/20245808/237033188-22ad2813-2d6a-4c5f-8e22-2cad130f44b6.png)
+
+カスタムCSSでスコアの合計やクリアの回数を表示することもできます。
+
 # summary.html
 
 summary.htmlでは統計データを表示できます。
