@@ -39,6 +39,9 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 zipファイルをダウンロードして、解凍してください。
 
 解凍ファイルの中のinf-notebook.exeをダブルクリックして、起動してください。
+
+**バージョンアップの際は解凍ファイルを全て上書きしてください。**
+
 ***
 
 [リリース一覧](https://github.com/kaktuswald/inf-notebook/releases)
