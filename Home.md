@@ -1,3 +1,9 @@
+# ☆ 更新内容(バージョン0.10.2.0)
+
+* DPの配置オプションの誤認識を修正しました。
+
+* 「ライバルをぼかす」ボタンでフィルターをかけていないリザルトを「検索」タブで選択してしまうと、ボタンを押してもフィルターをかけられなくなる不具合を修正しました。
+
 # ☆ 更新内容(バージョン0.10.1.0)
 
 * 一部曲のノーツ数の誤認識を修正しました。
@@ -43,7 +49,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 
 # ☆ インストール
 ***
-**>> [inf-notebook-v0.10.1.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.10.1.0/inf-notebook-v0.10.1.0.zip) <<**
+**>> [inf-notebook-v0.10.2.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.10.2.0/inf-notebook-v0.10.2.0.zip) <<**
 
 zipファイルをダウンロードして、解凍してください。
 
