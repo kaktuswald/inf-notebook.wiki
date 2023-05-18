@@ -1,0 +1,19 @@
+[version 0.9.0.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.9.0.0)
+
+[version 0.8.1.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.8.1.0)
+
+[version 0.8.0.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.8.0.0)
+
+[version 0.7.0.1](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.7.0.1)
+
+[version 0.6.0.2](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.6.0.2)
+
+[version 0.5.0.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.5.0.0)
+
+[version 0.4.0.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.4.0.0)
+
+[version 0.3.0.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.3.0.0)
+
+[version 0.2.0.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.2.0.0)
+
+[version before 0.1.4.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-before-0.1.4.0)
