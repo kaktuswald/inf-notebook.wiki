@@ -1,12 +1,12 @@
 # ☆ 更新内容(バージョン0.10.3.0)
 
-* 他ツール(OBSのウィンドウキャプチャ等)でINFINITASをキャプチャーしているとリザルトを記録できなくなる不具合を修正しました。
+* INFINITASを見つける方法を予備的に追加しました。
 
-キャプチャー中は対象のウィンドウに黄色い枠が挿入されるWindowsの仕様があるので、黄色い枠がついたまま画像保存される場合があります。
+効果は、ないかもしれません。
 
-また、黄色い枠がつくかどうかはキャプチャー方法の設定にも依存されます(OBSの場合は自動やWindows10方式を選択の場合)
+* Ctrl+F10で自由なタイミングでスクリーンショットを撮れるようにしました。
 
-BitBlt式を選択すれば黄色い枠はつきませんが、処理が重くなります。
+ファイルはrawsフォルダに保存されます。また、結構重いです。
 
 * 配置オプションの誤認識を修正しました。
 
@@ -69,7 +69,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 
 # ☆ インストール
 ***
-**>> [inf-notebook-v0.10.2.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.10.2.0/inf-notebook-v0.10.2.0.zip) <<**
+**>> [inf-notebook-v0.10.3.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.10.3.0/inf-notebook-v0.10.3.0.zip) <<**
 
 zipファイルをダウンロードして、解凍してください。
 
