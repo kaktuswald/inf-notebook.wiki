@@ -22,7 +22,7 @@ recent.htmlでは過去12時間のプレイ曲数とプレイした曲が表示�
 
 ただし途中落ちして更新もしなかったリザルトは対象としません。
 
-![Screenshot 2023-05-06 17-55-34](https://user-images.githubusercontent.com/20245808/236614123-4616026d-e593-4ea4-9350-56f0379a4674.png)
+![recenthtml](https://github.com/kaktuswald/inf-notebook/assets/20245808/240e356a-cefd-43f4-91cf-1ff892c8ec0c)
 
 ブラウザソースのデフォルトのサイズは800x600なので、必要に応じて高さを変更してください。
 
@@ -30,7 +30,7 @@ recent.htmlでは過去12時間のプレイ曲数とプレイした曲が表示�
 
 プレイ曲数とプレイ曲目を違う場所に配置したい場合は、recent.htmlを表示するソースを複数作成してクロップ(トリミング)等してください。
 
-![recent](https://user-images.githubusercontent.com/20245808/237033188-22ad2813-2d6a-4c5f-8e22-2cad130f44b6.png)
+![recent](https://github.com/kaktuswald/inf-notebook/assets/20245808/55ea9298-5972-4a27-838e-2f173841788c)
 
 カスタムCSSでスコアの合計やクリアの回数を表示することもできます。
 
@@ -42,5 +42,5 @@ summary.htmlでは統計データを表示できます。
 
 出したいものを変更する場合はエクスポートウィンドウで表示したいものを選択して、作成されたCSSをブラウザソースのカスタムCSSにコピー＆ペーストしてください。
 
-![summary](https://user-images.githubusercontent.com/20245808/236613008-a483c2d2-a8e7-4faf-b424-b74caefc169d.png)
+![summary](https://github.com/kaktuswald/inf-notebook/assets/20245808/f90b6a52-2780-4e69-9ced-0e80e439a8fe)
 
