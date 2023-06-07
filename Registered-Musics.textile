@@ -16,6 +16,7 @@
 24th Century BOY
 250bpm
 255
+27th style
 3y3s
 3y3s(Long ver.)
 405nm (Ryu☆mix)
@@ -40,6 +41,7 @@ AFRO KNUCKLE
 AGAiN
 AGEHA
 AIR RAID FROM THA UNDAGROUND
+AKASHIC BREAK
 ALBA -黎明-
 ALBIDA
 ALFARSHEAR 双神威に廻る夢
@@ -75,6 +77,7 @@ Amabie
 Amazing Mirage
 Amor De Verao
 Ancient Scapes
+And-RoiD
 Angelic Jelly
 Angels & Demons
 Anisakis -somatic mutation type"Forza"-
@@ -94,6 +97,7 @@ Aurora
 BABY LOVE
 BALLAD FOR YOU～想いの雨～
 BALLAD THE FEATHERS
+BEAT PRISONER
 BEMANI PRO LEAGUE Theme
 BITTER CHOCOLATE STRIKER
 BLACK JACKAL
@@ -187,6 +191,7 @@ Catch Our Fire!
 Caterpillar
 Central Station
 Chain of pain
+Change Yourself
 Change the World
 ChaserXX
 Chemical Cookie
@@ -212,6 +217,7 @@ Cookie Bouquets
 Cosmic Cat
 Cradle
 Cranberry City ft. Luschel
+Crank It
 Critical Crystal
 Cyber Force
 Cyber Force -DJ Yoshitaka Remix-
@@ -262,6 +268,7 @@ DoLL
 Don't Stop!
 Don't be afraid myself
 Donkey Donk
+Double Dribble
 Double Loving Heart
 Dr. Chemical & Killing Machine
 Drastic Dramatic
@@ -277,6 +284,7 @@ ECHIDNA
 EDEN
 ELECTRIC MASSIVE DIVER
 EMPTY OF THE SKY
+EROICA
 EURO-ROMANCE
 EXE
 EXTREME MACH COLLIDER
@@ -296,6 +304,7 @@ Engraved Mark
 Erosion Mark
 Evans
 Everlasting Last
+Everlasting Message
 Everlasting Resort
 Exchange Place
 Exhaust Hype
@@ -323,6 +332,7 @@ Flip Flap
 Fly Above
 Fly you to the star
 Follow Tomorrow
+Forgetting Machine
 Fractal
 Free Style
 Freeway Shuffle
@@ -340,8 +350,10 @@ GENERATE feat.綾倉盟
 GENOCIDE
 GENOM SCREAMS
 GET READY!!
+GHOST
 GHOST REVIVAL
 GIGA THRASH
+GIGA VOLTAGE
 GIGANT
 GO OVER WITH GLARE -ROOTAGE 26-
 GOLD RUSH
@@ -402,9 +414,11 @@ High School Love
 Highcharge Divolt
 Hitch Hiker2
 Hold My Hand
+Holic
 Hollywood Galaxy
 Holy Snow
 Honey Trap
+Horizons of Promise
 Hormiga obrera
 Howling
 Hurry Hurry
@@ -433,13 +447,16 @@ INSOMNIA
 INVISIBLE STRIX
 IX
 IXION
+If
 Illegal Function Call
 Illusionary Waterlily
 Immortal
 In Heaven
 In The Breeze
 In the Blackest Den
+Inferno of Fomalhaut
 Infinite cave
+Infinity Mirror
 Initiation
 Inner Spirit
 Insane Techniques
@@ -448,6 +465,7 @@ Invitation from Mr.C
 JOMANDA
 JOURNEY TO "FANTASICA" (IIDX LIMITED)
 Jam&Marmalade
+Jetcoaster Windy
 Journey
 Just a Little Smile
 KAISER PHOENIX
@@ -507,7 +525,9 @@ Linus
 Liquid Crystal Girl feat. echo
 Little Little Princess
 Little Star
+Loads Of THe Roundtable
 London Affairs Beckoned With Money Loved By Yellow Papers.
+Lost Souls
 Lost wing at.0
 Love Again...
 Love Is Eternity
@@ -541,6 +561,7 @@ Marie Antoinette
 Marmalade Reverie
 Medicine of love
 Megalara Garuda
+Mel
 Melody Life
 Mermaid girl
 Mermaid girl-秋葉工房 MIX-
@@ -568,6 +589,7 @@ NO LIMIT -オレ達に限界は無い-
 NPC World
 NZM
 Narcissus At Oasis
+Nasty Techniques
 Necroxis Girl
 Neonlights
 Never Fade Away
@@ -604,6 +626,7 @@ Only for now
 Ou Legends
 Outbreak
 Overload Frontier
+Override
 PAPAYAPA BASS
 PARADISE LOST
 PARANOIA MAX～DIRTY MIX～
@@ -611,6 +634,7 @@ PARANOIA survivor MAX
 PARANOiA ～HADES～
 PATRIOTISM
 PENDUAL TALISMAN
+PHASE SHIFT MANEUVER
 PLASMA
 PLEASE DON'T GO
 POINT ZERO
@@ -672,6 +696,7 @@ Raspberry Heart(English version)
 Raspberry Railgun
 Rave Cannon
 Rave Patroller
+Rave lithosphere
 Rave*it!! Rave*it!!
 Re:GENERATION
 Ready To Rockit Blues
@@ -734,6 +759,7 @@ STARLIGHT JUNCTION
 STEEL NEEDLE
 STELLAR WIND
 STILL IN MY HEART
+STOIC HYPOTHESIS
 STULTI
 SURVIVOR
 SWEET LAB
@@ -783,6 +809,7 @@ Souhait bleu
 Sounds Of Summer
 Space Dog
 SpaceLand☆TOYBOX
+Sparkle Smilin'
 Special One
 Sphere
 Spica
@@ -808,10 +835,12 @@ Sweet Radar
 Sweet Sweet Magic
 Symmetry
 Synergy For Angels
+T-REX vs Velociraptor (In the Far east euphoria)
 TECHNO Style Essentials
 TEXTURE
 THANK YOU FOR PLAYING
 THE BLACK KNIGHT
+THE BRAVE MUST DIE
 THE CANNONBALLER
 THE DAY OF JUBILATIONS
 THE DEEP STRIKER
@@ -1152,6 +1181,7 @@ yellow head joe
 バッドエンド・シンドローム
 バビロニア
 パ→ピ→プ→Yeah!
+ヒマワリ
 ビューティフルレシート
 ピアノ協奏曲第１番”蠍火”
 フェティッシュペイパー ～脇の汗回転ガール～
@@ -1244,6 +1274,7 @@ yellow head joe
 火影
 灼熱 Pt.2 Long Train Running
 灼熱Beach Side Bunny
+灼熱Beach Side Bunny (Masayoshi Iimori Remix)
 炸裂！イェーガー電光チョップ！！(JAEGER FINAL ATTACK)
 焔極OVERKILL
 煉獄のエルフェリア
@@ -1268,6 +1299,7 @@ yellow head joe
 草原の王女-軌跡を辿って-
 華爛漫 -Flowers-
 華蝶風雪
+華麗なる大犬円舞曲
 蒼い衝動
 虹色
 虹色の花
