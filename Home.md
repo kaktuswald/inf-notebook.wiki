@@ -1,3 +1,9 @@
+# ☆ 更新内容(バージョン0.11.0.1)
+
+* INFINITASをアップデートから続けて起動したときに見つけられなくなる不具合を修正しました。
+
+アップデート完了時に「ランチャーを起動する」にチェックを入れて起動すると不具合が発生します。
+
 # ☆ 更新内容(バージョン0.11.0.0)
 
 * INFINITASが見つからない場合のある不具合を修正しました。
@@ -32,7 +38,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 
 # ☆ インストール
 ***
-**>> [inf-notebook-v0.11.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.11.0.0/inf-notebook-v0.11.0.0.zip) <<**
+**>> [inf-notebook-v0.11.0.1.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.11.0.1/inf-notebook-v0.11.0.1.zip) <<**
 
 zipファイルをダウンロードして、解凍してください。
 
