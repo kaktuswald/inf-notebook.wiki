@@ -1,3 +1,9 @@
+# ☆ 更新内容(バージョン0.11.0.2)
+
+* エクスポートからCSV出力を行った際に、一部の曲の記録をすべて削除してしまう不具合を修正しました。
+
+6/7に追加された32曲がその対象です。
+
 # ☆ 更新内容(バージョン0.11.0.1)
 
 * INFINITASをアップデートから続けて起動したときに見つけられなくなる不具合を修正しました。
@@ -38,7 +44,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 
 # ☆ インストール
 ***
-**>> [inf-notebook-v0.11.0.1.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.11.0.1/inf-notebook-v0.11.0.1.zip) <<**
+**>> [inf-notebook-v0.11.0.2.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.11.0.2/inf-notebook-v0.11.0.2.zip) <<**
 
 zipファイルをダウンロードして、解凍してください。
 
