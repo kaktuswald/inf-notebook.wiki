@@ -1,3 +1,9 @@
+# ☆ 更新内容(バージョン0.12.1.1)
+
+* レジェンダリア譜面をプレイしたときにリザルトが保存されない不具合の修正。
+
+* レジェンダリア譜面に対応。
+
 # ☆ 更新内容(バージョン0.12.0.0)
 
 * 「今日のリザルト」が「最近のリザルト」になりました。
@@ -38,7 +44,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 
 # ☆ インストール
 ***
-**>> [inf-notebook-v0.12.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.12.0.0/inf-notebook-v0.12.0.0.zip) <<**
+**>> [inf-notebook-v0.12.1.1.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.12.1.1/inf-notebook-v0.12.1.1.zip) <<**
 
 zipファイルをダウンロードして、解凍してください。
 
