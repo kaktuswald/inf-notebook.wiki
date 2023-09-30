@@ -6,6 +6,10 @@
 
 従来の曲名の絞り込みに加えて、バージョンの絞り込みができます。
 
+* エクスポート機能を強化しました。
+
+統計データの分母がプレイ済み曲数から収録曲数になりました。
+
 * 設定ウィンドウを別に作りました。
 
 画面左下の設定ボタンを押してください。
@@ -18,9 +22,9 @@
 
 # ☆ inf-notebook とは
 beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していくツールです。
-![main1](https://github.com/kaktuswald/inf-notebook/assets/20245808/04e7001c-4390-432d-b9c5-f47117cb3083)
-![main2](https://github.com/kaktuswald/inf-notebook/assets/20245808/058f0d6e-83a2-43a2-bb79-8d1419c72e47)
-![main3](https://github.com/kaktuswald/inf-notebook/assets/20245808/1a021ac0-e200-4345-8358-9b21926072a0)
+![main1](https://github.com/kaktuswald/inf-notebook/assets/20245808/14a93951-b61d-485e-a122-f83d2dbfd346)
+![main2](https://github.com/kaktuswald/inf-notebook/assets/20245808/e2b5df54-84c6-4bd8-a34b-b55169f83ca9)
+![main3](https://github.com/kaktuswald/inf-notebook/assets/20245808/db4581af-a873-4287-8095-4d2a116ee711)
 
 # ☆ インストール
 ***
@@ -82,7 +86,6 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 CtrlキーやShiftキーを使って複数のリザルトを選択して、ツイートすることもできます。
 
 ## ☆☆ 曲検索タブ
-![曲検索](https://user-images.githubusercontent.com/20245808/212465248-692e0e38-b936-48d4-9ba2-7cf79c7e1a90.png)
 ![musicsearch](https://github.com/kaktuswald/inf-notebook/assets/20245808/fe269efd-64d1-47bf-a0c2-e6223475d80d)
 
 ![曲削除](https://user-images.githubusercontent.com/20245808/221151837-d022c8fe-9590-44dd-900f-3a7959f25c1f.png)
