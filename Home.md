@@ -20,6 +20,8 @@
 
 * 前回実行時に記録されたリザルトの更新フラグが正常でなかった不具合を修正しました。
 
+* 統計データ(エクスポート)表示設定のデフォルトが誤っていた不具合を修正しました。
+
 # ☆ inf-notebook とは
 beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していくツールです。
 ![main1](https://github.com/kaktuswald/inf-notebook/assets/20245808/14a93951-b61d-485e-a122-f83d2dbfd346)
