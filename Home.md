@@ -1,3 +1,17 @@
+# ☆ 更新内容(バージョン0.13.2.0)
+
+* 記録を削除したときの不具合の修正。
+
+削除した記録がベスト記録だったときにベスト記録に残ってしまっていたため
+
+過去の記録をさかのぼって次の最高記録を探すようにしました。
+
+* INFINITASを検出できなくなる不具合を修正しました。
+
+INFINITASアップデート直後の「ランチャーを起動する」にチェックを入れてINFINITASを起動すると
+
+リザルト手帳がINFINITASを検出できなくなる。
+
 # ☆ 更新内容(バージョン0.13.1.0)
 
 * 設定の「更新があるときのみリザルトを記録する」がオンで更新がない場合でも音が鳴る不具合を修正しました。
@@ -34,7 +48,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 
 # ☆ インストール
 ***
-**>> [inf-notebook-v0.13.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.13.0.0/inf-notebook-v0.13.0.0.zip) <<**
+**>> [inf-notebook-v0.13.2.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.13.2.0/inf-notebook-v0.13.2.0.zip) <<**
 
 zipファイルをダウンロードして、解凍してください。
 
