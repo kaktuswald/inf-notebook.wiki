@@ -2,13 +2,23 @@
 
 * 起動時に統計データを表示します。
 
+![summary](https://github.com/kaktuswald/inf-notebook/assets/20245808/86bfdfb8-815a-4873-852b-9e863443f6f9)
+
 表示と同時にexprtフォルダに画像保存します。
 
-表示内容の設定変更を追加しました。
+H-CLEARはEXH-CLEAR以上(EXH-CLEAR, F-COMBO含む)を意味します。
+
+設定から表示内容を変更できます。
+
+エクスポートしたCSVファイルを使用します。
 
 * 選曲時に選択曲の情報を表示します。
 
+![musicinformation](https://github.com/kaktuswald/inf-notebook/assets/20245808/9a01aacd-b6ec-47bb-bb46-a04dd7b10eec)
+
 表示と同時にexprtフォルダに画像保存します。
+
+「-----」表記は正規です。
 
 * リザルト手帳終了時にCSV出力を行う設定を追加しました。
 
