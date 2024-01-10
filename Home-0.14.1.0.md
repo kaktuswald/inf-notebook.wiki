@@ -2,7 +2,7 @@
 
 * 起動時に統計データを表示します。
 
-![summary](https://github.com/kaktuswald/inf-notebook/assets/20245808/86bfdfb8-815a-4873-852b-9e863443f6f9)
+![統計](https://github.com/kaktuswald/inf-notebook/assets/20245808/43c164f0-f744-438f-98a6-102094e1260b)
 
 表示と同時にexprtフォルダに画像保存します。
 
@@ -14,7 +14,7 @@ H-CLEARはEXH-CLEAR以上(EXH-CLEAR, F-COMBO含む)を意味します。
 
 * 選曲時に選択曲の情報を表示します。
 
-![musicinformation](https://github.com/kaktuswald/inf-notebook/assets/20245808/9a01aacd-b6ec-47bb-bb46-a04dd7b10eec)
+![選曲](https://github.com/kaktuswald/inf-notebook/assets/20245808/222ff350-b2a1-4fe0-9315-64cac36b2744)
 
 表示と同時にexprtフォルダに画像保存します。
 
@@ -53,6 +53,9 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 ![main1](https://github.com/kaktuswald/inf-notebook/assets/20245808/14a93951-b61d-485e-a122-f83d2dbfd346)
 ![main2](https://github.com/kaktuswald/inf-notebook/assets/20245808/e2b5df54-84c6-4bd8-a34b-b55169f83ca9)
 ![main3](https://github.com/kaktuswald/inf-notebook/assets/20245808/db4581af-a873-4287-8095-4d2a116ee711)
+![統計](https://github.com/kaktuswald/inf-notebook/assets/20245808/43c164f0-f744-438f-98a6-102094e1260b)
+![選曲](https://github.com/kaktuswald/inf-notebook/assets/20245808/222ff350-b2a1-4fe0-9315-64cac36b2744)
+
 
 # ☆ インストール
 ***
