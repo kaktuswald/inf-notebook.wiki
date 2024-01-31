@@ -107,7 +107,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 
 # ☆ インストール
 ***
-**>> [inf-notebook-v0.14.2.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.14.2.0/inf-notebook-v0.14.2.0.zip) <<**
+**>> [inf-notebook-v0.14.2.2.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.14.2.2/inf-notebook-v0.14.2.2.zip) <<**
 
 zipファイルをダウンロードして、解凍してください。
 
