@@ -1,8 +1,28 @@
 **-------------------------------------**
 
-**>> [inf-notebook-v0.15.1.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.15.1.0/inf-notebook-v0.15.1.0.zip) <<**
+**>> [inf-notebook-v0.15.2.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.15.1.0/inf-notebook-v0.15.2.0.zip) <<**
 
 **-------------------------------------**
+
+# ☆ 更新内容(バージョン0.15.2.0)
+
+* バージョン0.15.0.0以降で最近の曲が統計データに反映されないこと場合のある不具合の修正
+
+アップデート以降の一回目の起動時のみ、全記録ファイルの一括読み出しを行い、統計データに反映されます。
+
+* ライバル欄全体のぼかしをライバル名のみにする設定を追加
+
+![設定small](https://github.com/kaktuswald/inf-notebook/assets/20245808/c3dfc7a3-e351-4383-878a-f7267000622e)
+
+![default1small](https://github.com/kaktuswald/inf-notebook/assets/20245808/7640a3fe-a264-479c-891a-1f0febf3bb35)
+⇒
+![compact1small](https://github.com/kaktuswald/inf-notebook/assets/20245808/9895daf0-2953-4032-b588-155f3dfdb3a6)
+
+![default2](https://github.com/kaktuswald/inf-notebook/assets/20245808/aabb7ac8-93a2-4e00-9c98-523b5371143f)
+⇒
+![compact2](https://github.com/kaktuswald/inf-notebook/assets/20245808/dd50623c-345f-4d00-967e-e96d5b65c0d4)
+
+
 
 # ☆ 更新内容(バージョン0.15.1.0)
 
@@ -59,7 +79,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していく
 
 # ☆ インストール
 ***
-**>> [inf-notebook-v0.15.1.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.15.1.0/inf-notebook-v0.15.1.0.zip) <<**
+**>> [inf-notebook-v0.15.2.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.15.2.0/inf-notebook-v0.15.2.0.zip) <<**
 
 zipファイルをダウンロードして、解凍してください。
 
