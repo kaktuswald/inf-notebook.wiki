@@ -1,6 +1,6 @@
 **-------------------------------------**
 
-**>> [inf-notebook-v0.15.2.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.15.1.0/inf-notebook-v0.15.2.0.zip) <<**
+**>> [inf-notebook-v0.15.2.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.15.2.0/inf-notebook-v0.15.2.0.zip) <<**
 
 **-------------------------------------**
 
