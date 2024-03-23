@@ -1,3 +1,5 @@
+beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを記録していくツールです。
+
 **-------------------------------------**
 
 **>> [inf-notebook-v0.15.2.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.15.2.0/inf-notebook-v0.15.2.0.zip) <<**
