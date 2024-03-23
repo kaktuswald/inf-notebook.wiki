@@ -1,3 +1,5 @@
+# ☆ inf-notebook とは
+
 beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを記録していくツールです。
 
 **-------------------------------------**
@@ -71,8 +73,7 @@ INFINITASはデフォルトだと **CtrlとShiftがスクラッチに割り当�
 
 H-CLEARならH-CLEARの曲のみをカウントします。
 
-# ☆ inf-notebook とは
-beatmaniaIIDX INFINITASのリザルト画像を取得して、記録していくツールです。
+# ☆ スクリーンショット
 ![main1](https://github.com/kaktuswald/inf-notebook/assets/20245808/14a93951-b61d-485e-a122-f83d2dbfd346)
 ![main2](https://github.com/kaktuswald/inf-notebook/assets/20245808/e2b5df54-84c6-4bd8-a34b-b55169f83ca9)
 ![main3](https://github.com/kaktuswald/inf-notebook/assets/20245808/db4581af-a873-4287-8095-4d2a116ee711)
