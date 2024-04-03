@@ -108,7 +108,7 @@ C:\Games\beatmania IIDX INFINITAS\launcher\modules\\**bm2dx_er.exe**
 
 C:\Games\beatmania IIDX INFINITAS\launcher\modules\\**bm2dx_launcher.exe**
 
-**両方の**実行ファイルを右クリックメニューからプロパティを開いて
+**すべての**実行ファイルを右クリックメニューからプロパティを開いて
 
 「互換性」タブの「全画面表示の最適化を無効にする」チェックを**外して**ください。
 
