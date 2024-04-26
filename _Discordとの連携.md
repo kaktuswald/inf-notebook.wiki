@@ -126,21 +126,20 @@
 
 ![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/cd67e079-5db4-4603-9749-90b5cf7c0d85)
 
-ウェブフックを作成のボタンを押します。
+連携サービスを選択して、ウェブフックを作成のボタンを押します。
 
-![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/e4f45402-7ccd-4232-886f-1188d0440c5a)
+![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/e8058434-1533-4925-babc-1cd61fd72493)
 
 追加されたウェブフックが表示されます。詳細を開いてお名前を自由に変更できます。
 
 ウェブフックURLをコピーのボタンを押すとURLがクリップボードにコピーされるので、これを提供してください。
 
-![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/0087687a-14ca-400a-bba2-3be8144c695f)
+![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/e4f45402-7ccd-4232-886f-1188d0440c5a)
 
-選択のテキストチャンネルに１個以上のウェブフックが設定済みの場合は、連携サービスを選択したときの表示が少し変わります。
+選択のテキストチャンネルに既に１個以上のウェブフックが設定済みの場合は、連携サービスを選択したときの表示が少し変わります。
 
 ![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/9d3ec31a-2113-48d1-8c3a-f349fab6adcd)
 
 新しいウェブフックのボタンを押してください。
 
 ![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/62b7efad-25e6-40ba-969e-8ac27386e772)
-
