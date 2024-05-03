@@ -24,9 +24,9 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 投稿機能の使い方やDiscordサーバ管理者の方の設定方法は以下のリンクから見てください。
 
 ***
-[連携投稿の設定方法](https://github.com/kaktuswald/inf-notebook/wiki/_%E9%80%A3%E6%90%BA%E6%8A%95%E7%A8%BF)
+[連携投稿の設定方法](https://github.com/kaktuswald/inf-notebook/wiki/%E9%80%A3%E6%90%BA%E6%8A%95%E7%A8%BF)
 
-[連携投稿(サーバ設定)](https://github.com/kaktuswald/inf-notebook/wiki/_%E9%80%A3%E6%90%BA%E6%8A%95%E7%A8%BF(%E3%82%B5%E3%83%BC%E3%83%90%E8%A8%AD%E5%AE%9A))
+[連携投稿(サーバ設定)](https://github.com/kaktuswald/inf-notebook/wiki/%E9%80%A3%E6%90%BA%E6%8A%95%E7%A8%BF(%E3%82%B5%E3%83%BC%E3%83%90%E8%A8%AD%E5%AE%9A))
 ***
 
 * ディスプレイの拡大/縮小設定が100%以外のときにリザルト手帳が動作しない現象に対応しました。
