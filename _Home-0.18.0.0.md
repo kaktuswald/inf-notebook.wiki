@@ -27,6 +27,15 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/dcd2b03d-c1a1-406d-a071-f5ebc5632758)
 ![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/c65959d4-94a4-461c-b461-7af59cd0f24b)
 
+> [!TIP]
+> ノーツレーダー値はアーケードデータに準拠しているため、アーケードに存在しない曲・譜面は計算の対象になりません。
+> 
+> アーケードからデータを集計されている、**ノーツレーダーbot**さんのご厚意に預っての機能提供になります。
+>
+> **ノーツレーダーbotさん**にはこの場でもって御礼申し上げます。
+> 
+> **ノーツレーダーbotさん** X(https://twitter.com/NotesRadarBot)
+
 * インストーラを追加
 
 リザルト手帳のインストール方法が変わります。
