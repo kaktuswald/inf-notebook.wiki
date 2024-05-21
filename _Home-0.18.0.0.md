@@ -42,6 +42,12 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 インストール先を選択することができます。アップデートの際は、インストールされているフォルダを選択してください。
 
+* グラフ等のファイル保存する画像の文字に黒色の枠線をつけて、背景を透過
+
+![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/d4a41e8c-5867-4d8b-b7ee-cab5b205b7a9)
+![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/8ba68c33-3cff-4c20-8e19-9e93e105a9ed)
+![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/8b7772e4-7f11-495b-b916-60f40b3c1a64)
+
 * recent.html内のレジェンダリア曲の文字色のデフォルト値を調整
 
 exportフォルダにあるrecent.html(最近プレイした曲が出る)のレジェンダリア曲の文字色が暗い赤色だったので、紫色にしました。
@@ -58,7 +64,6 @@ exportフォルダにあるrecent.html(最近プレイした曲が出る)のレ�
 <img src="https://github.com/kaktuswald/inf-notebook/assets/20245808/14a93951-b61d-485e-a122-f83d2dbfd346" width="30%" />
 <img src="https://github.com/kaktuswald/inf-notebook/assets/20245808/e2b5df54-84c6-4bd8-a34b-b55169f83ca9" width="30%" />
 <img src="https://github.com/kaktuswald/inf-notebook/assets/20245808/db4581af-a873-4287-8095-4d2a116ee711" width="30%" />
-
 
 <img src="https://github.com/kaktuswald/inf-notebook/assets/20245808/43c164f0-f744-438f-98a6-102094e1260b" width="30%" />
 <img src="https://github.com/kaktuswald/inf-notebook/assets/20245808/3d790a52-12e3-44f3-a205-c46a7dc6e21f" width="30%" />
