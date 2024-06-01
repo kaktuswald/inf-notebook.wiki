@@ -2,11 +2,13 @@
 
 beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを記録していくツールです。
 
-**-------------------------------------**
+***
 
-**>> [inf-notebook-v0.18.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.18.0.0/inf-notebook-v0.18.0.0.zip) <<**
+**>> [inf-notebook-installer1.0.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook-installer1.0.0.0.zip) <<**
 
-**-------------------------------------**
+**>> [最新リリース](https://github.com/kaktuswald/inf-notebook/releases/latest) <<**
+
+***
 
 # ☆ 更新内容(バージョン0.18.0.0)
 
@@ -34,11 +36,11 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 * インストーラを追加
 
-リザルト手帳のインストール方法が変わります。
+新しいリザルト手帳のインストール方法を追加しました。
 
 圧縮ファイルを解凍して、infnotebook_installer.exeを実行してください。
 
-![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/a860b36a-c219-4dbe-b4d8-16fd9a8a47cb)
+![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/eb96996a-1d8b-4834-bb53-1d49dc2a8e56)
 
 インストール先を選択することができます。アップデートの際は、インストールされているフォルダを選択してください。
 
@@ -70,19 +72,19 @@ exportフォルダにあるrecent.html(最近プレイした曲が出る)のレ�
 
 # ☆ インストール
 ***
-**>> [inf-notebook-v0.18.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/download/v0.18.0.0/inf-notebook-v0.18.0.0.zip) <<**
+**>> [inf-notebook-installer1.0.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook1.0.0.0.zip) <<**
 
 圧縮ファイルを解凍して、infnotebook_installer.exeを実行してください。
 
-![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/a860b36a-c219-4dbe-b4d8-16fd9a8a47cb)
+![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/eb96996a-1d8b-4834-bb53-1d49dc2a8e56)
 
 インストール先を選択することができます。アップデートの際は、インストールされているフォルダを選択してください。
 
+もしくは以下のリンクから圧縮ファイルをダウンロードして解凍してください。
+
+**>> [最新リリース](https://github.com/kaktuswald/inf-notebook/releases/latest) <<**
+
 ***
-
-[リリース一覧](https://github.com/kaktuswald/inf-notebook/releases)
-
-Wikiの編集が忘れられている場合は、リリース一覧から最新バージョンを見つけてください・・。
 
 # ☆ お気をつけください
 ***
