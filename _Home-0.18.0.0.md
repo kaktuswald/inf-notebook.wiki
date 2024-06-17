@@ -95,10 +95,10 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 最近のリザルトタブから対象のリザルトを選択して、ボタンを押してください。リザルトはCtrlやShiftを押しながらで複数選択できます。
 
-    - 【画像保存】リザルトを画像ファイル保存します。
-    - 【ライバル隠して保存】ライバル欄にぼかしを入れてリザルト画像をファイルに保存します。
-    - 【ポスト】Xにポストします。
-    - 【誤認識の通報】(設定の【画像の収集に協力する】が有効時)リザルト画像の切り抜きをクラウドにアップロードします。
+- 【画像保存】リザルトを画像ファイル保存します。
+- 【ライバル隠して保存】ライバル欄にぼかしを入れてリザルト画像をファイルに保存します。
+- 【ポスト】Xにポストします。
+- 【誤認識の通報】(設定の【画像の収集に協力する】が有効時)リザルト画像の切り抜きをクラウドにアップロードします。
 
 ## グラフ等のファイル保存する画像の文字に黒色の枠線をつけて、背景を透過
 
@@ -115,11 +115,8 @@ exportフォルダにあるrecent.html(最近プレイした曲が出る)のレ�
 
 # ☆ スクリーンショット
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/db0c44cd-9ead-4832-a303-083a84e3a75d">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/c230a75a-e469-4276-95e3-60bf811bcbc7">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/b1538c5f-51f6-47ef-8cd9-9384dd8c09a3">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/5c7c7f2d-a1ac-454d-b20c-9b188a818379">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/cb262012-f06a-4134-97f0-248076e859d5">
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/22573936-6086-47d5-8121-4e7e395ae8a9">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/cb262012-f06a-4134-97f0-248076e859d5">
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/e6766666-d06e-41ee-990c-09f7c429dea5">
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/78997503-ad49-4f99-984f-3c88e9e22f5e">
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/9b72c901-3e8f-4b10-85c8-b5198404d926">
@@ -127,14 +124,11 @@ exportフォルダにあるrecent.html(最近プレイした曲が出る)のレ�
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/2b6df537-f0ca-413a-920b-a06258651743">
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/81ae32e6-167f-4fa8-8cc7-1d0d47b55b7e">
 
-<img width="255" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/b1d57599-1f6a-4cdb-a7dd-b72c3b580039">
-<img width="255" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/b6d984d3-3663-420f-bbe2-3ae176c2805e">
-<img width="255" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/65cd947d-530f-4ab4-9e87-814111c6d486">
-
-<img width="406" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/c2e1686e-5d00-42f5-9789-d5fa7978fec2">
-<img width="406" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/74dcd916-65bd-41ee-99cf-efe2c2177242">
-<img width="406" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/8b9abeb2-d131-40e6-8e7c-129fb6fb347f">
-<img width="406" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/21ba7335-10b3-4b0e-8966-65e0aeebe6b9">
+<!--
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/c230a75a-e469-4276-95e3-60bf811bcbc7">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/b1538c5f-51f6-47ef-8cd9-9384dd8c09a3">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/5c7c7f2d-a1ac-454d-b20c-9b188a818379">
+-->
 
 # ☆ インストール
 ***
