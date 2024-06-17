@@ -12,7 +12,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 # ☆ 更新内容(バージョン0.18.0.0)
 
-* ノーツレーダーを実装
+## ノーツレーダーを実装
 
 起動時にノーツレーダーを表示します。
 
@@ -34,7 +34,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 > 
 > アーケードからデータを集計されている、**ノーツレーダーbotさん([Xアカウント](https://twitter.com/NotesRadarBot))** のご厚意に預っての機能提供になります。
 
-* インストーラを追加
+## インストーラを追加
 
 新しいリザルト手帳のインストール方法を追加しました。
 
@@ -44,15 +44,71 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 インストール先を選択することができます。アップデートの際は、インストールされているフォルダを選択してください。
 
-* グラフ等のファイル保存する画像の文字に黒色の枠線をつけて、背景を透過
+## 画像の表示をタブ分け
+
+<img width="248" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/16f5b736-b52a-4c51-8330-ffcaf9aa7d4e">
+
+### インフォメーション
+起動時の状態やインフィニタスがローディングになったときに表示します。
+
+<img width="186" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/5d926404-9127-417b-9a57-2103bc2db975">
+<img width="186" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/165869b3-c76b-482d-adaf-5b3d45b80e4b">
+<img width="186" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/4f47517e-92ac-4136-9c02-0448c8e2f12b">
+<img width="186" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/c2915055-4885-409a-91b9-12cf0763d136">
+
+### 統計
+<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/02acce11-2149-4fa1-b1c3-3addf38b9f31">
+
+- 【カウント方式 切替】設定の「統計データの曲数」を切り替えて再集計します。
+- 【表示内容 設定】設定ウィンドウの統計タブを開きます
+
+### スクリーンショット
+<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/eb8be562-d300-4758-9553-1fb3cc530ca1">
+
+- 【リザルトフォルダを開く】リザルト画像の保存先のフォルダを開きます。前バージョンからボタンの場所が移動しています。
+- 【ライバル隠しフォルダを開く】ライバル欄をぼかしたリザルト画像の保存先のフォルダを開きます。前バージョンからボタンの場所が移動しています。
+
+### 譜面記録
+<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/218ea01e-d87f-4499-ae8b-c47091920a96">
+
+- 【画像保存】表示している画像を保存します。
+- 【譜面記録のポスト】(グラフタブのボタンと同一機能)表示している譜面の記録をポストするページを開きます。
+- 【フォルダを開く】譜面記録画像の保存先のフォルダを開きます。
+
+### グラフ
+<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/9bd94f7f-ec0a-4b61-89bd-81b721307f77">
+<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/349885b3-f16a-4209-9d59-9c26f2b21d66">
+
+【未作成】と出ているときは、文字あたりをクリックするとグラフ画像を作ります。
+
+- 【画像保存】表示している画像を保存します。
+- 【譜面記録のポスト】(グラフタブのボタンと同一機能)表示している譜面の記録をポストするページを開きます。
+- 【フォルダを開く】グラフ画像の保存先のフォルダを開きます。
+
+## リザルト関連のボタンの移動
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/b9ad7ac3-de3d-4cce-935b-8bd27addde46">
+
+いくつかのボタンの場所を移動しました。
+
+最近のリザルトタブから対象のリザルトを選択して、ボタンを押してください。リザルトはCtrlやShiftを押しながらで複数選択できます。
+
+    - 【画像保存】リザルトを画像ファイル保存します。
+    - 【ライバル隠して保存】ライバル欄にぼかしを入れてリザルト画像をファイルに保存します。
+    - 【ポスト】Xにポストします。
+    - 【誤認識の通報】(設定の【画像の収集に協力する】が有効時)リザルト画像の切り抜きをクラウドにアップロードします。
+
+## グラフ等のファイル保存する画像の文字に黒色の枠線をつけて、背景を透過
 
 ![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/d4a41e8c-5867-4d8b-b7ee-cab5b205b7a9)
 ![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/8ba68c33-3cff-4c20-8e19-9e93e105a9ed)
 ![image](https://github.com/kaktuswald/inf-notebook/assets/20245808/8b7772e4-7f11-495b-b916-60f40b3c1a64)
 
-* recent.html内のレジェンダリア曲の文字色のデフォルト値を調整
+## recent.html内のレジェンダリア曲の文字色のデフォルト値を調整
 
 exportフォルダにあるrecent.html(最近プレイした曲が出る)のレジェンダリア曲の文字色が暗い赤色だったので、紫色にしました。
+
+## メニューを追加
+<img width="744" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/f1adca1b-ca94-4efb-b64c-5164a8f87fe3">
 
 # ☆ スクリーンショット
 <!--
