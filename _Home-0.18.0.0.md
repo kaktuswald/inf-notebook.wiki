@@ -57,7 +57,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 <img width="187" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/3b619b00-5c1c-4277-8bd2-ff06b4e8f712">
 
 ### 統計
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/59f74488-fa70-404b-920a-3a817cbb06a4">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/f96274f1-9155-40eb-a800-7cb9f92ab685">
 
 - 【カウント方式 切替】設定の「統計データの曲数」を切り替えて再集計します。
 - 【表示内容 設定】設定ウィンドウの統計タブを開きます
@@ -66,21 +66,21 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/11bb0272-a2d1-48c9-a4a0-6b0cb7daaf3c">
 
 ### スクリーンショット
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/fb24c7ef-abf2-446b-b663-0bb7045316ac">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/ee3e5d77-b96f-4a46-aec9-6983f0c0b4a4">
 
 - 【リザルトフォルダを開く】リザルト画像の保存先のフォルダを開きます。前バージョンからボタンの場所が移動しています。
 - 【ライバル隠しフォルダを開く】ライバル欄をぼかしたリザルト画像の保存先のフォルダを開きます。前バージョンからボタンの場所が移動しています。
 
 ### 譜面記録
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/911a4bf8-9ff0-40c9-9190-892bd19b29b7">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/8aca90db-a39a-4407-9fb4-979c476ef198">
 
 - 【画像保存】表示している画像を保存します。
 - 【譜面記録のポスト】(グラフタブのボタンと同一機能)表示している譜面の記録をポストするページを開きます。
 - 【フォルダを開く】譜面記録画像の保存先のフォルダを開きます。
 
 ### グラフ
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/d9364560-e344-4fea-9db0-c80c01488310">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/e4d46d01-8851-4cdd-95d1-9e665224f02c">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/1da0c801-4444-49d8-84a4-754796ec4265">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/48fd263a-f5c3-4b39-a2d2-365e45660dbb">
 
 【未作成】と出ているときは、文字あたりをクリックするとグラフ画像を作ります。
 
@@ -89,7 +89,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 - 【フォルダを開く】グラフ画像の保存先のフォルダを開きます。
 
 ## リザルト関連のボタンの移動
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/b26b7d37-159b-45da-8b2c-5699248c039a">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/6ed13a42-f7ef-4847-93ed-79dc86f3a359">
 
 いくつかのボタンの場所を移動しました。
 
@@ -99,6 +99,18 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 - 【ライバル隠して保存】ライバル欄にぼかしを入れてリザルト画像をファイルに保存します。
 - 【ポスト】Xにポストします。
 - 【誤認識の通報】(設定の【画像の収集に協力する】が有効時)リザルト画像の切り抜きをクラウドにアップロードします。
+
+## 曲検索タブ内のボタンの追加
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/6719cae8-485d-4386-9c7e-e77f5b11755e">
+
+前バージョンまで右クリックメニューでできた処理をボタンにしました。
+
+- 【選択曲の記録全削除】選択している曲の記録をすべて削除します。選択曲のすべての譜面が対応になるのでお気をつけください。
+- 【選択記録の削除】選択しているタイムスタンプの記録を削除します。
+
+削除ボタンを押して記録を消しても画像は残りますが、リザルト手帳からは表示できなくなります。
+
+現在バージョンでは削除しても統計データとノーツレーダーの再計算は行いません。
 
 ## グラフ等のファイル保存する画像の文字に黒色の枠線をつけて、背景を透過
 
@@ -120,15 +132,9 @@ exportフォルダにあるrecent.html(最近プレイした曲が出る)のレ�
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/e6766666-d06e-41ee-990c-09f7c429dea5">
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/78997503-ad49-4f99-984f-3c88e9e22f5e">
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/9b72c901-3e8f-4b10-85c8-b5198404d926">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/5f9533f7-5ebc-46b9-9d61-11a1cc3a0fca">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/2b6df537-f0ca-413a-920b-a06258651743">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/81ae32e6-167f-4fa8-8cc7-1d0d47b55b7e">
-
-<!--
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/c230a75a-e469-4276-95e3-60bf811bcbc7">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/b1538c5f-51f6-47ef-8cd9-9384dd8c09a3">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/5c7c7f2d-a1ac-454d-b20c-9b188a818379">
--->
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/0a1b4c41-5dc0-4deb-8c27-0b4475749029">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/ff5527ba-6eab-4ac8-b3cc-9cabec1f849c">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/738c8b46-d5be-4b50-b1db-aca81b7d1961">
 
 # ☆ インストール
 ***
@@ -216,7 +222,7 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 <img width="187" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/3b619b00-5c1c-4277-8bd2-ff06b4e8f712">
 
 ### ☆☆☆ 統計
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/59f74488-fa70-404b-920a-3a817cbb06a4">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/f96274f1-9155-40eb-a800-7cb9f92ab685">
 
 - 【カウント方式 切替】設定の「統計データの曲数」を切り替えて再集計します。
 - 【表示内容 設定】設定ウィンドウの統計タブを開きます
@@ -225,21 +231,21 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/11bb0272-a2d1-48c9-a4a0-6b0cb7daaf3c">
 
 ### ☆☆☆ スクリーンショット
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/fb24c7ef-abf2-446b-b663-0bb7045316ac">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/ee3e5d77-b96f-4a46-aec9-6983f0c0b4a4">
 
 - 【リザルトフォルダを開く】リザルト画像の保存先のフォルダを開きます。前バージョンからボタンの場所が移動しています。
 - 【ライバル隠しフォルダを開く】ライバル欄をぼかしたリザルト画像の保存先のフォルダを開きます。前バージョンからボタンの場所が移動しています。
 
 ### ☆☆☆ 譜面記録
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/911a4bf8-9ff0-40c9-9190-892bd19b29b7">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/8aca90db-a39a-4407-9fb4-979c476ef198">
 
 - 【画像保存】表示している画像を保存します。
 - 【譜面記録のポスト】(グラフタブのボタンと同一機能)表示している譜面の記録をポストするページを開きます。
 - 【フォルダを開く】譜面記録画像の保存先のフォルダを開きます。
 
 ### ☆☆☆ グラフ
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/d9364560-e344-4fea-9db0-c80c01488310">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/e4d46d01-8851-4cdd-95d1-9e665224f02c">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/1da0c801-4444-49d8-84a4-754796ec4265">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/48fd263a-f5c3-4b39-a2d2-365e45660dbb">
 
 【未作成】と出ているときは、文字あたりをクリックするとグラフ画像を作ります。
 
@@ -250,7 +256,7 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 ## ☆☆ 右上のタブ
 
 ### ☆☆☆ 最近のリザルト
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/c7b108c2-43b9-4914-88ca-86d499d85800">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/cfb80964-d034-4dfe-88de-aaa906494ed7">
 
 選択したリザルトをメインのスクリーンショットタブに表示します。
 
@@ -262,20 +268,23 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 - 【誤認識の通報】(設定の【画像の収集に協力する】が有効時)リザルト画像の切り抜きをクラウドにアップロードします。
 
 ### ☆☆☆ 曲検索タブ
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/61629a2a-2000-4955-af49-51a79d63960e">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/999041a7-3401-405d-895f-1920a5c15427">
 
 バージョンと曲名を入力して該当する曲名を検索できます。
 
 プレイモード・譜面難易度・曲名を選択すると、メインの譜面記録タブに記録データを表示します。
 
-リストの選択した曲名の右クリックメニューから曲のデータの削除ができます(保存済みの画像ファイルは残ります)。
+更に右下のリストからタイムスタンプを選択することで、そのときのリザルトを表示します。
 
-更に右下のリストからタイムスタンプを選択することで、そのときのリザルトを表示します(。
+- 【選択曲の記録全削除】選択している曲の記録をすべて削除します。選択曲のすべての譜面が対応になるのでお気をつけください。
+- 【選択記録の削除】選択しているタイムスタンプの記録を削除します。
 
-リストの選択した日時の右クリックメニューからリザルトデータの削除ができます(保存済みの画像ファイルは残ります)。
+削除ボタンを押して記録を消しても画像は残りますが、リザルト手帳からは表示できなくなります。
+
+現在バージョンでは削除しても統計データとノーツレーダーの再計算は行いません。
 
 ### ☆☆☆ 連携登録タブ
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/a2b05c36-8164-4bb5-81cc-e7fa945397d1">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/40fe46d7-5f01-49a5-9440-5fb84a62283a">
 
 投稿先を設定しておくことで、Discordというサービスの設定先のテキストチャンネルに自動的にリザルトが投稿される機能です。
 
@@ -290,7 +299,7 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 ***
 
 ### ☆☆☆ ノーツレーダータブ
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/c03c2968-310f-43ee-bb92-bc2d7b35b821">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/5aae1945-8553-4450-953e-f0498c9c9a12">
 
 プレイモードを選択するとノーツレーダー値を表示します(TOTAL)。
 
@@ -330,8 +339,6 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 <img width="406" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/74dcd916-65bd-41ee-99cf-efe2c2177242">
 <img width="406" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/8b9abeb2-d131-40e6-8e7c-129fb6fb347f">
 <img width="406" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/21ba7335-10b3-4b0e-8966-65e0aeebe6b9">
-
-![エクスポート](https://user-images.githubusercontent.com/20245808/231683888-181a954f-ac71-4bf0-b0a9-274232c121c5.png)
 
 メインウィンドウの「エクスポート」ボタンを押すと上のウィンドウが出ます。
 
