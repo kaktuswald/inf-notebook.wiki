@@ -51,33 +51,36 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ### インフォメーション
 起動時の状態やインフィニタスがローディングになったときに表示します。
 
-<img width="186" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/5d926404-9127-417b-9a57-2103bc2db975">
-<img width="186" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/165869b3-c76b-482d-adaf-5b3d45b80e4b">
-<img width="186" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/4f47517e-92ac-4136-9c02-0448c8e2f12b">
-<img width="186" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/c2915055-4885-409a-91b9-12cf0763d136">
+<img width="187" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/e7c8a6a3-a735-4542-b3bd-6fd5193ddd11">
+<img width="187" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/71051cbd-6a11-4a57-9fb6-312c1c8b2c97">
+<img width="187" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/4bfcea64-e278-456e-a666-4cf43b32f28d">
+<img width="187" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/3b619b00-5c1c-4277-8bd2-ff06b4e8f712">
 
 ### 統計
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/751f42c0-8a13-4a96-94ba-dd171d05440a">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/59f74488-fa70-404b-920a-3a817cbb06a4">
 
 - 【カウント方式 切替】設定の「統計データの曲数」を切り替えて再集計します。
 - 【表示内容 設定】設定ウィンドウの統計タブを開きます
 
+### ノーツレーダー
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/11bb0272-a2d1-48c9-a4a0-6b0cb7daaf3c">
+
 ### スクリーンショット
-<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/eb8be562-d300-4758-9553-1fb3cc530ca1">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/fb24c7ef-abf2-446b-b663-0bb7045316ac">
 
 - 【リザルトフォルダを開く】リザルト画像の保存先のフォルダを開きます。前バージョンからボタンの場所が移動しています。
 - 【ライバル隠しフォルダを開く】ライバル欄をぼかしたリザルト画像の保存先のフォルダを開きます。前バージョンからボタンの場所が移動しています。
 
 ### 譜面記録
-<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/218ea01e-d87f-4499-ae8b-c47091920a96">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/911a4bf8-9ff0-40c9-9190-892bd19b29b7">
 
 - 【画像保存】表示している画像を保存します。
 - 【譜面記録のポスト】(グラフタブのボタンと同一機能)表示している譜面の記録をポストするページを開きます。
 - 【フォルダを開く】譜面記録画像の保存先のフォルダを開きます。
 
 ### グラフ
-<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/9bd94f7f-ec0a-4b61-89bd-81b721307f77">
-<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/349885b3-f16a-4209-9d59-9c26f2b21d66">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/d9364560-e344-4fea-9db0-c80c01488310">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/e4d46d01-8851-4cdd-95d1-9e665224f02c">
 
 【未作成】と出ているときは、文字あたりをクリックするとグラフ画像を作ります。
 
@@ -86,7 +89,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 - 【フォルダを開く】グラフ画像の保存先のフォルダを開きます。
 
 ## リザルト関連のボタンの移動
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/b9ad7ac3-de3d-4cce-935b-8bd27addde46">
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/b26b7d37-159b-45da-8b2c-5699248c039a">
 
 いくつかのボタンの場所を移動しました。
 
@@ -174,25 +177,12 @@ INFINITASが起動直後のローディング中・選曲画面・リザルト�
 inf-notebookはINFINITASを見つけることができます。
 
 inf-notebookがINFINITASを見つけると、「INFINITASを見つけました」とウィンドウに表示します。
+<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/4ba3de86-2536-4526-97c7-59d08b1ea1f8">
 ***
 
 リザルトをすぐ閉じずに、**0.5秒くらいは表示させ**続けてください。
 
 **ミッション**や**ビット獲得**のカットインが表示された場合は、表示が**消えてから**0.5秒程度の表示が必要です。
-
-「今日のリザルト」タブのリストから選択するとリザルトを表示します。
-
-保存したいリザルトを選択してボタンを押すと画像ファイルを保存します。
-
-フォルダを開くボタンを押すと、表示している画像が保存されているフォルダを開きます。
-
-![ツイート](https://user-images.githubusercontent.com/20245808/221154776-9b71dd81-8154-4163-be96-4ad1a7cc980f.png)
-
-ツイートボタンを押すとブラウザでTwitterページを開きます。
-
-![複数選択](https://user-images.githubusercontent.com/20245808/221152657-3b6480b0-8710-4d86-8cb5-083e82f071c5.png)
-
-CtrlキーやShiftキーを使って複数のリザルトを選択して、ツイートすることもできます。
 
 ## ☆☆ 曲検索タブ
 ![musicsearch](https://github.com/kaktuswald/inf-notebook/assets/20245808/fe269efd-64d1-47bf-a0c2-e6223475d80d)
