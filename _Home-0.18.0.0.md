@@ -57,13 +57,18 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 <img width="187" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/3b619b00-5c1c-4277-8bd2-ff06b4e8f712">
 
 ### 統計
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/f96274f1-9155-40eb-a800-7cb9f92ab685">
+<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/6d503bf2-5e47-4584-8d91-0b454ba92fd9">
 
 - 【カウント方式 切替】設定の「統計データの曲数」を切り替えて再集計します。
 - 【表示内容 設定】設定ウィンドウの統計タブを開きます
+- 【統計のポスト】統計データをポストするページを開きます。
+- 【エクスポートフォルダを開く】(ノーツレーダータブのボタンと同一機能)統計画像(summary.png)の保存先のフォルダを開きます。
 
 ### ノーツレーダー
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/11bb0272-a2d1-48c9-a4a0-6b0cb7daaf3c">
+<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/c04bb01e-8cc7-4bce-815f-633dcbe26149">
+
+- 【ノーツレーダーのポスト】ノーツレーダーデータをポストするページを開きます。
+- 【エクスポートフォルダを開く】(統計タブのボタンと同一機能)ノーツレーダー画像(notesradar.png)の保存先のフォルダを開きます。
 
 ### スクリーンショット
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/ee3e5d77-b96f-4a46-aec9-6983f0c0b4a4">
@@ -222,13 +227,18 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 <img width="187" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/3b619b00-5c1c-4277-8bd2-ff06b4e8f712">
 
 ### ☆☆☆ 統計
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/f96274f1-9155-40eb-a800-7cb9f92ab685">
+<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/6d503bf2-5e47-4584-8d91-0b454ba92fd9">
 
 - 【カウント方式 切替】設定の「統計データの曲数」を切り替えて再集計します。
 - 【表示内容 設定】設定ウィンドウの統計タブを開きます
+- 【統計のポスト】統計データをポストするページを開きます。
+- 【エクスポートフォルダを開く】(ノーツレーダータブのボタンと同一機能)統計画像(summary.png)の保存先のフォルダを開きます。
 
 ### ☆☆☆ ノーツレーダー
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/11bb0272-a2d1-48c9-a4a0-6b0cb7daaf3c">
+<img width="372" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/c04bb01e-8cc7-4bce-815f-633dcbe26149">
+
+- 【ノーツレーダーのポスト】ノーツレーダーデータをポストするページを開きます。
+- 【エクスポートフォルダを開く】(統計タブのボタンと同一機能)ノーツレーダー画像(notesradar.png)の保存先のフォルダを開きます。
 
 ### ☆☆☆ スクリーンショット
 <img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/ee3e5d77-b96f-4a46-aec9-6983f0c0b4a4">
