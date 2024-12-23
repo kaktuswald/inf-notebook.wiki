@@ -10,6 +10,16 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 ***
 
+# ☆ 更新内容(バージョン0.18.2.0)
+
+- EPOLISのリザルト背景に対応
+
+- Xにポストする際に付するハッシュタグの設定を追加
+
+![image](https://github.com/user-attachments/assets/803e43a4-76eb-4fa4-ab70-b6ed177cb40a)
+
+ハッシュタグに限らず活用することもできます。
+
 # ☆ 更新内容(バージョン0.18.1.0)
 
 ## プレイ中にINFINITASがローディング中だと誤認識する不具合の修正
