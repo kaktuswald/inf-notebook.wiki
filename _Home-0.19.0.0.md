@@ -13,9 +13,13 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 # ☆ 更新内容(バージョン0.19.0.0)
 
 ## 画面デザインを大幅に変更
-- OBSの画面キャプチャーで表示できなくなりました。
+- OBSの画面キャプチャーを使用する場合、Windows10 (1903以降)を選択する必要があります。
+
+![image](https://github.com/user-attachments/assets/eb3793f3-4b94-4ac2-8ce1-3c4439bed408)
 
 ## ノーツレーダー・グラフのデザインを大幅に変更
+![a7506d3e-56de-47b0-aff8-c4ad5ac102bc](https://github.com/user-attachments/assets/ba05cb8e-3635-45b4-8457-1a457e652dd5)
+![bbf6dfbb-545e-435b-87fd-aa8ace1a2977](https://github.com/user-attachments/assets/86945d79-17d9-4351-badd-da3495dfb78c)
 
 ## 「最近のリザルト」タブ内のリストの曲名・タイムスタンプ表示の切り替えを廃止
 - リストには常に曲名を表示します。
@@ -29,6 +33,14 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ## 初回起動時の、収集画像アップロードのお願いのメッセージを削除
 
 ## 譜面を選択したときにグラフを自動的に作成するように変更
+
+## 「選択譜面の記録全削除」ボタンを追加
+![image](https://github.com/user-attachments/assets/303f7425-d398-49c2-ae39-0376289db46b)
+
+## ノーツレーダーのポスト時のテキストフォーマットを変更
+![image](https://github.com/user-attachments/assets/72fb9665-756d-4d12-add8-f1704d2f66e6)
+===>
+![image](https://github.com/user-attachments/assets/8c171919-d031-46da-8bae-f75331e49e13)
 
 
 ## メニューを追加
