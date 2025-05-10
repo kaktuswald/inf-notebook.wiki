@@ -42,20 +42,11 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ===>
 ![image](https://github.com/user-attachments/assets/8c171919-d031-46da-8bae-f75331e49e13)
 
+## メニューを削除
+- ウィンドウデザインを変更したために使用できなくなりました。
+- その代わりにメニューから実行できていた「CSV出力」と「最近のデータのリセット」のボタンを追加しました。
 
-## メニューを追加
-<img width="744" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/f1adca1b-ca94-4efb-b64c-5164a8f87fe3">
-
-# ☆ スクリーンショット
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/db0c44cd-9ead-4832-a303-083a84e3a75d">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/22573936-6086-47d5-8121-4e7e395ae8a9">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/cb262012-f06a-4134-97f0-248076e859d5">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/e6766666-d06e-41ee-990c-09f7c429dea5">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/78997503-ad49-4f99-984f-3c88e9e22f5e">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/9b72c901-3e8f-4b10-85c8-b5198404d926">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/0a1b4c41-5dc0-4deb-8c27-0b4475749029">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/ff5527ba-6eab-4ac8-b3cc-9cabec1f849c">
-<img width="373" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/738c8b46-d5be-4b50-b1db-aca81b7d1961">
+![image](https://github.com/user-attachments/assets/1858293a-bcc7-4837-a60e-a8f2dde10f3f)
 
 # ☆ インストール
 ***
