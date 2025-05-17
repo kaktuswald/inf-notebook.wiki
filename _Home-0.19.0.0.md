@@ -13,13 +13,27 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 # ☆ 更新内容(バージョン0.19.0.0)
 
 ## 画面デザインを大幅に変更
+![image](https://github.com/user-attachments/assets/e620526b-4476-4532-bfe4-8ed888bef93d)
 - OBSの画面キャプチャーを使用する場合、Windows10 (1903以降)を選択する必要があります。
 
 ![image](https://github.com/user-attachments/assets/eb3793f3-4b94-4ac2-8ce1-3c4439bed408)
 
-## ノーツレーダー・グラフのデザインを大幅に変更
-![a7506d3e-56de-47b0-aff8-c4ad5ac102bc](https://github.com/user-attachments/assets/ba05cb8e-3635-45b4-8457-1a457e652dd5)
-![bbf6dfbb-545e-435b-87fd-aa8ace1a2977](https://github.com/user-attachments/assets/86945d79-17d9-4351-badd-da3495dfb78c)
+## メインタブの背景色を切り替えるボタンを追加
+- これは試験的な実装です、白背景で見難かったら切り替えてください。
+
+![image](https://github.com/user-attachments/assets/1cbfbdee-90fc-4939-a334-4c0a80e710d8)
+![image](https://github.com/user-attachments/assets/b3e6dee6-3d0a-4b02-bfa7-795372603db1)
+
+## 各種画像のデザインを大幅に変更
+![image](https://github.com/user-attachments/assets/72a72140-313d-4319-a524-5eded50478a8)
+![image](https://github.com/user-attachments/assets/5f62d9c3-d2a1-47aa-be78-18da719a4a42)
+![image](https://github.com/user-attachments/assets/c9b930d6-b547-404f-9b87-119d57f87797)
+![image](https://github.com/user-attachments/assets/231c60f4-9d6e-4f71-9b19-a91ea2584995)
+
+## 最近のリザルトのリストに今日の記録かどうかの表示を追加
+- 正確には、現在起動中に記録されたものかどうかです。このチェックが入っている記録でないと、リザルト画像のファイル保存ができません。
+
+![image](https://github.com/user-attachments/assets/41c477a4-8d42-4dc6-8004-75b7a2518872)
 
 ## 「最近のリザルト」タブ内のリストの曲名・タイムスタンプ表示の切り替えを廃止
 - リストには常に曲名を表示します。
