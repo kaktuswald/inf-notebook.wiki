@@ -77,6 +77,11 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 **>> [最新リリース](https://github.com/kaktuswald/inf-notebook/releases/latest) <<**
 
 ***
+# ☆ 初回起動時の注意
+***
+初回起動時に以下のような確認ウィンドウが出ますが、許可してください。
+***
+![image](https://github.com/user-attachments/assets/c214ed8a-1fcf-4389-b560-cc66e1b1bb29)
 
 # ☆ お気をつけください
 ***
