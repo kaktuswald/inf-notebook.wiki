@@ -52,6 +52,13 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 > 設定された番号から後方に順番に使えるポート番号を探して空いているポートを使用します。
 > 決まったポート番号を使用したい場合は変更してください。
 
+## OBSにブラウザソースとして使用できるファイルを追加
+ノーツレーダーや、選択している譜面の記録やグラフをOBSに載せることができます。
+exportフォルダ内の「notesradar.html」や「scoreinformation.html」、「scoregraph.html」を追加してください。
+OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は、「setting.css」ファイルを編集してリザルト手帳を実行しているPCのIPアドレスを指定してください。
+
+![image](https://github.com/user-attachments/assets/c8890ff4-5fc1-4dc4-974c-068a634a5deb)
+
 ## 譜面が選択されたときに、グラフが表示されるように変更
 - 前までは、グラフの表示に画面クリックが必要でした。
 
