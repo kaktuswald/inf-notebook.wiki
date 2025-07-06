@@ -40,6 +40,13 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 exportフォルダ内の「notesradar.html」や「scoreinformation.html」、「scoregraph.html」を追加してください。
 OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は、「setting.css」ファイルを編集してリザルト手帳を実行しているPCのIPアドレスを指定してください。
 
+> [!TIP]
+> 以前からある「summary.png」「musicinformation.png」「notesradar.png」は複数の理由から将来的に機能を消すつもりです。
+>
+> 使用されている方は、今回追加の方式に切り替えてもらえると助かります。こちらのほうが応答が早いです。
+>
+> 同様に「recent.html」「summary.html」もブラウザソース方式を起用したいと考えています。
+
 ![image](https://github.com/user-attachments/assets/c8890ff4-5fc1-4dc4-974c-068a634a5deb)
 
 ## 譜面が選択されたときに、グラフが表示されるように変更
@@ -68,6 +75,14 @@ OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は�
 
 > [!TIP]
 > Discord連携とは、リザルトが自動でDiscordの指定のテキストチャンネルに投稿される仕組みのことです。
+>
+> ウェブフックの作り方は[こちらの記事【GameWith】](https://gamewith.jp/discord/458325)をご参照ください。
+>
+> 順序としては、ウェブフックを作成してからイベント登録を行います。
+
+![image](https://github.com/user-attachments/assets/7b353446-1b4e-4d1e-9e7e-3ad5e8b5b464)
+![image](https://github.com/user-attachments/assets/8f03acb3-a54c-432a-a4c3-5dd7fccc5e8f)
+![image](https://github.com/user-attachments/assets/0332e875-4301-4395-90ce-061e39446adf)
 
 ## 「最近のリザルト」タブ内のリストの曲名・タイムスタンプ表示の切り替えを廃止
 - リストには常に曲名を表示します。
@@ -87,7 +102,7 @@ OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は�
 将来的な機能拡張用に試験運用中です。
 
 > [!TIP]
-> 設定された番号から後方に順番に使えるポート番号を探して空いているポートを使用します。
+> 設定された番号が使用できない場合、適当に別のポート番号が使用されます。
 > 決まったポート番号を使用したい場合は変更してください。
 
 ## 初回起動時の、収集画像アップロードのお願いのメッセージを削除
