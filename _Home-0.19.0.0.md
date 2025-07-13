@@ -36,16 +36,16 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ![image](https://github.com/user-attachments/assets/41c477a4-8d42-4dc6-8004-75b7a2518872)
 
 ## OBSにブラウザソースとして使用できるファイルを追加
-ノーツレーダーや、選択している譜面の記録やグラフをOBSに載せることができます。
-exportフォルダ内の「notesradar.html」や「scoreinformation.html」、「scoregraph.html」を追加してください。
+統計・ノーツレーダーや、選択している譜面の記録やグラフをOBSに載せることができます。
+exportフォルダ内の「summary2.html」・「notesradar.html」や「scoreinformation.html」・「scoregraph.html」を追加してください。
 OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は、「setting.css」ファイルを編集してリザルト手帳を実行しているPCのIPアドレスを指定してください。
 
+また、メインタブの「インフォメーション」(information.html)と「スクリーンショット」(screenshot.html)の画像もOBSに追加できます。
+
 > [!TIP]
-> 以前からある「summary.png」「musicinformation.png」「notesradar.png」は複数の理由から将来的に機能を消すつもりです。
+> 以前からある「summary.png」「musicinformation.png」「notesradar.png」はいくつかの理由から将来的に機能を消すつもりです。
 >
 > 使用されている方は、今回追加の方式に切り替えてもらえると助かります。こちらのほうが応答が早いです。
->
-> 同様に「recent.html」「summary.html」もブラウザソース方式を起用したいと考えています。
 
 ![image](https://github.com/user-attachments/assets/c8890ff4-5fc1-4dc4-974c-068a634a5deb)
 
@@ -56,14 +56,6 @@ OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は�
 - インフォメーション・統計・ノーツレーダー・スクリーンショット(リザルト)・譜面記録・グラフのすべての画像がドラッグ＆ドロップできます。
 - ファイルへの保存に使えます。
 - ポストに画像をつけやすくなりました。
-
-## 「選択譜面の記録全削除」ボタンを追加
-![image](https://github.com/user-attachments/assets/303f7425-d398-49c2-ae39-0376289db46b)
-
-## ノーツレーダーのポスト時のテキストフォーマットを変更
-![image](https://github.com/user-attachments/assets/72fb9665-756d-4d12-add8-f1704d2f66e6)
-===>
-![image](https://github.com/user-attachments/assets/8c171919-d031-46da-8bae-f75331e49e13)
 
 ## 「連携投稿」を「イベント」に変更
 - イベントの運用方法はこれまで通り、[Discord](https://discord.com/)との連携です。
@@ -83,6 +75,21 @@ OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は�
 ![image](https://github.com/user-attachments/assets/7b353446-1b4e-4d1e-9e7e-3ad5e8b5b464)
 ![image](https://github.com/user-attachments/assets/8f03acb3-a54c-432a-a4c3-5dd7fccc5e8f)
 ![image](https://github.com/user-attachments/assets/0332e875-4301-4395-90ce-061e39446adf)
+
+## 常にライバルを隠した画像を表示する設定を追加
+<img width="343" height="103" alt="image" src="https://github.com/user-attachments/assets/523bdd13-d2bd-4640-85a6-acad2d84d840" />
+
+- スクリーンショットのタブ内でボタンで切り替えることもできます。
+
+<img width="217" height="54" alt="image" src="https://github.com/user-attachments/assets/680e842a-cc03-4e13-95d4-fbef18179a7a" />
+
+## 「選択譜面の記録全削除」ボタンを追加
+![image](https://github.com/user-attachments/assets/303f7425-d398-49c2-ae39-0376289db46b)
+
+## ノーツレーダーのポスト時のテキストフォーマットを変更
+![image](https://github.com/user-attachments/assets/72fb9665-756d-4d12-add8-f1704d2f66e6)
+===>
+![image](https://github.com/user-attachments/assets/8c171919-d031-46da-8bae-f75331e49e13)
 
 ## 「最近のリザルト」タブ内のリストの曲名・タイムスタンプ表示の切り替えを廃止
 - リストには常に曲名を表示します。
