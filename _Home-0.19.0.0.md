@@ -30,6 +30,9 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ![image](https://github.com/user-attachments/assets/c9b930d6-b547-404f-9b87-119d57f87797)
 ![image](https://github.com/user-attachments/assets/231c60f4-9d6e-4f71-9b19-a91ea2584995)
 
+## リザルト背景「CastHour」に対応
+- とても長らくお待たせいたしました・・。
+
 ## 最近のリザルトのリストに今日の記録かどうかの表示を追加
 - 正確には、現在起動中に記録されたものかどうかです。このチェックが入っている記録でないと、リザルト画像のファイル保存ができません。
 
