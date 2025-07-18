@@ -13,16 +13,11 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 # ☆ 更新内容(バージョン0.19.0.0)
 
 ## 画面デザインを大幅に変更
-![image](https://github.com/user-attachments/assets/e620526b-4476-4532-bfe4-8ed888bef93d)
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/b5a98dfd-fbbe-46c4-8302-f85a249fb85a" />
+
 - OBSの画面キャプチャーを使用する場合、Windows10 (1903以降)を選択する必要があります。
 
 ![image](https://github.com/user-attachments/assets/eb3793f3-4b94-4ac2-8ce1-3c4439bed408)
-
-## メインタブの背景色を切り替えるボタンを追加
-- これは試験的な実装です、白背景で見難かったら切り替えてください。
-
-![image](https://github.com/user-attachments/assets/1cbfbdee-90fc-4939-a334-4c0a80e710d8)
-![image](https://github.com/user-attachments/assets/b3e6dee6-3d0a-4b02-bfa7-795372603db1)
 
 ## 各種画像のデザインを大幅に変更
 ![image](https://github.com/user-attachments/assets/72a72140-313d-4319-a524-5eded50478a8)
@@ -36,7 +31,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ## 最近のリザルトのリストに今日の記録かどうかの表示を追加
 - 正確には、現在起動中に記録されたものかどうかです。このチェックが入っている記録でないと、リザルト画像のファイル保存ができません。
 
-![image](https://github.com/user-attachments/assets/41c477a4-8d42-4dc6-8004-75b7a2518872)
+<img width="324" height="148" alt="image" src="https://github.com/user-attachments/assets/3b89c796-fd79-438e-bf92-63a8a374d781" />
 
 ## OBSにブラウザソースとして使用できるファイルを追加
 統計・ノーツレーダーや、選択している譜面の記録やグラフをOBSに載せることができます。
@@ -75,19 +70,19 @@ OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は�
 >
 > 順序としては、ウェブフックを作成してからイベント登録を行います。
 
-![image](https://github.com/user-attachments/assets/7b353446-1b4e-4d1e-9e7e-3ad5e8b5b464)
-![image](https://github.com/user-attachments/assets/8f03acb3-a54c-432a-a4c3-5dd7fccc5e8f)
-![image](https://github.com/user-attachments/assets/0332e875-4301-4395-90ce-061e39446adf)
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/c687ccd3-7828-47e2-9623-4e6d37d19f66" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/787b94d5-6cbf-4751-92e0-46f49af77470" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/a6004fca-6a92-46b7-b747-d2438be90410" />
 
 ## 常にライバルを隠した画像を表示する設定を追加
-<img width="343" height="103" alt="image" src="https://github.com/user-attachments/assets/523bdd13-d2bd-4640-85a6-acad2d84d840" />
+<img width="347" height="361" alt="image" src="https://github.com/user-attachments/assets/e24028e2-491a-47d2-8da3-f6c89dd6aa75" />
 
 - スクリーンショットのタブ内でボタンで切り替えることもできます。
 
-<img width="217" height="54" alt="image" src="https://github.com/user-attachments/assets/680e842a-cc03-4e13-95d4-fbef18179a7a" />
+<img width="223" height="136" alt="image" src="https://github.com/user-attachments/assets/c1eb394f-733c-4a62-9ad7-9810d514ff50" />
 
 ## 「選択譜面の記録全削除」ボタンを追加
-![image](https://github.com/user-attachments/assets/303f7425-d398-49c2-ae39-0376289db46b)
+<img width="324" height="99" alt="image" src="https://github.com/user-attachments/assets/03b53647-6d0a-4f22-974f-f5e97965d1be" />
 
 ## ノーツレーダーのポスト時のテキストフォーマットを変更
 ![image](https://github.com/user-attachments/assets/72fb9665-756d-4d12-add8-f1704d2f66e6)
@@ -98,8 +93,8 @@ OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は�
 - リストには常に曲名を表示します。
 - 「最近のリザルトに曲名を表示する」の設定項目を削除しました。
 
-## 設定項目の追加
-![image](https://github.com/user-attachments/assets/a1bcc1bb-1ce0-486b-8fc2-09a78cb9baa2)
+## ポート番号設定の追加
+<img width="351" height="376" alt="image" src="https://github.com/user-attachments/assets/ecc40639-e8f7-42eb-ae30-4dea43395675" />
 
 - メインサーバ
 
@@ -109,7 +104,7 @@ OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は�
 - ソケットサーバ
 
 バックグラウンドでSocketサーバが動作します。そのポート番号です。
-将来的な機能拡張用に試験運用中です。
+リザルト手帳の起動と別PCでOBSを使用する場合はこのポート番号が重要になります。
 
 > [!TIP]
 > 設定された番号が使用できない場合、適当に別のポート番号が使用されます。
@@ -121,7 +116,7 @@ OBSを実行するPCがリザルト手帳を実行するPCと異なる場合は�
 - ウィンドウデザインを変更したために使用できなくなりました。
 - その代わりにメニューから実行できていた「CSV出力」と「最近のデータのリセット」のボタンを追加しました。
 
-![image](https://github.com/user-attachments/assets/1858293a-bcc7-4837-a60e-a8f2dde10f3f)
+<img width="370" height="154" alt="image" src="https://github.com/user-attachments/assets/5733c7d3-20d4-4b70-b1d0-8753539213f6" />
 
 # ☆ インストール
 ***
@@ -173,7 +168,7 @@ inf-notebookはINFINITASを見つけることができます。
 
 inf-notebookがINFINITASを見つけると、「INFINITASを見つけました」とウィンドウに表示します。
 
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/9e9afbc8-01f5-40a2-9d2b-f5174d36d022" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/d44f5aab-3cfc-4966-8909-009b9e186565" />
 
 ***
 リザルトをすぐ閉じずに、**0.5秒くらいは表示させ**続けてください。
@@ -181,7 +176,7 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 **ビット獲得**のカットインが表示された場合は、表示が**消えてから**0.5秒程度の表示が必要です。
 
 ## ☆☆ メインウィンドウ
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/fac9479d-e29a-403f-99df-a537bbf01d20" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/ceaf3e18-6de1-4490-b1f8-6a33ee50a485" />
 
 ### ☆☆☆ 左上の表示
 - 【INFINITASを見つけました】リザルト手帳がINFINITASを見つけていると黄色文字で表示します。
@@ -214,14 +209,12 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 ### ☆☆☆ インフォメーション
 起動時の状態やインフィニタスがローディングになったときに表示します。
 
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/33285915-3182-468b-bbc3-3dcf0702bb95" />
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/1e1254b9-7910-4699-a765-23eac6eabd8f" />
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/dec30f7b-889d-474e-86dd-870cbedb22b1" />
-
-<img width="187" alt="image" src="https://github.com/kaktuswald/inf-notebook/assets/20245808/71051cbd-6a11-4a57-9fb6-312c1c8b2c97">
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/906e5c7f-581d-4f62-a241-99673f62e740" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/fc42efbc-0d54-4f8a-9d2d-05f8fec9b4fa" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/49c30062-3e0e-4b2d-a892-2e5742cbd6ad" />
 
 ### ☆☆☆ 統計
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/cba91e1b-7279-4f23-9934-cfb0c9393521" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/7cda833c-8ca9-42d3-8bb1-57336ecfb534" />
 
 - 【カウント方式 切替】設定の「統計データの曲数」を切り替えて再集計します。
 - 【表示内容 設定】設定ウィンドウの統計タブを開きます
@@ -229,27 +222,27 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 - 【エクスポートフォルダを開く】(ノーツレーダータブのボタンと同一機能)統計画像(summary.png)の保存先のフォルダを開きます。
 
 ### ☆☆☆ ノーツレーダー
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/66628f21-d424-4279-a1c2-bf01b9fc0edb" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/bf15b1ef-db7c-4c22-9cac-93cc914ecfdf" />
 
 - 【ノーツレーダーのポスト】ノーツレーダーデータをポストするページを開きます。
 - 【エクスポートフォルダを開く】(統計タブのボタンと同一機能)ノーツレーダー画像(notesradar.png)の保存先のフォルダを開きます。
 
 ### ☆☆☆ スクリーンショット
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/6cceff4c-8632-4dfb-bbf9-6a18605c143c" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/0eadb532-c209-4d28-a379-89dd00458160" />
 
 - 【リザルトフォルダを開く】リザルト画像の保存先のフォルダを開きます。前バージョンからボタンの場所が移動しています。
 - 【ライバル隠しフォルダを開く】ライバル欄をぼかしたリザルト画像の保存先のフォルダを開きます。前バージョンからボタンの場所が移動しています。
 - 【ライバル隠し 切替】表示リザルト画像のライバル欄のぼかしの有無を切り替えます。
 
 ### ☆☆☆ 譜面記録
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/7f7326e2-8ebc-4bef-94b9-8bc2c6cf8ae8" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/e32c96c8-50c9-4953-89cf-8aa032738834" />
 
 - 【画像保存】表示している画像を保存します。
 - 【譜面記録のポスト】(グラフタブのボタンと同一機能)表示している譜面の記録をポストするページを開きます。
 - 【フォルダを開く】譜面記録画像の保存先のフォルダを開きます。
 
 ### ☆☆☆ グラフ
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/52321743-fe81-44c5-95a3-e01135ba3697" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/04eb1a7a-25b8-4510-a749-2a18bd6d5baf" />
 
 - 【画像保存】表示している画像を保存します。
 - 【譜面記録のポスト】(グラフタブのボタンと同一機能)表示している譜面の記録をポストするページを開きます。
@@ -258,7 +251,7 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 ## ☆☆ 右上のタブ
 
 ### ☆☆☆ 最近のリザルト
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/1da3ac0e-8017-48ea-a5bb-4c50c967a226" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/76417355-9004-44a6-b642-17c9a0994f22" />
 
 選択したリザルトをメインのスクリーンショットタブに表示します。
 
@@ -270,7 +263,7 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 - 【誤認識の通報】(設定の【画像の収集に協力する】が有効時)リザルト画像の切り抜きをクラウドにアップロードします。
 
 ### ☆☆☆ 曲検索タブ
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/e3783294-efcc-4adc-ab6b-1d390f491f78" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/8d9401f8-5d08-4069-91fd-9134cd1afd4f" />
 
 バージョンと曲名を入力して該当する曲名を検索できます。
 
@@ -287,7 +280,7 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 現在バージョンでは削除しても統計データとノーツレーダーの再計算は行いません。
 
 ### ☆☆☆ イベントタブ
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/c6a2b19c-b8e6-4c86-8a3f-44bcd0d8c3a7" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/48628571-fcc7-4359-86d3-ae985d56aac1" />
 
 イベントへ参加すると、イベント開催者に自動的にリザルトが投稿される機能です。
 
@@ -299,7 +292,7 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 公開設定で登録すれば、すべてのリザルト手帳ユーザが簡単に参加が可能です。
 
 ### ☆☆☆ ノーツレーダータブ
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/bc8b1616-3a86-4091-a14e-633f297eae06" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/801ff056-f998-43fa-a19d-0060815d9c13" />
 
 プレイモードを選択するとノーツレーダー値を表示します(TOTAL)。
 
@@ -309,10 +302,8 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 - 【上位50曲】同じ曲の難易度違いを含めた、全譜面対象のレーダー値上位50譜面を表示します。
 
 ## ☆☆ 設定
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/f69689fd-488e-4e0d-a4a9-52db25a524fc" />
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/b3e465d0-47fb-4e73-8cf4-2bad2b718892" />
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/18efed28-25a8-427c-a850-2af829dcea70" />
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/3d9ad31a-1463-4d1c-b420-ee865b4acfd4" />
+<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/fb4af2c0-2321-4d79-b4c3-ca8e4b1276bc" />
+<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/1b4a6ad6-6462-4fe7-ab9b-d7dfe4230ec8" />
 
 設定ウィンドウを開きます。
 
@@ -339,11 +330,11 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 メインの統計タブに表示する集計対象を選択します。
 
 ## ☆☆ エクスポート
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/faa41329-4024-464f-ae84-4063cd167f57" />
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/63c03d87-4833-4360-8ba6-93f3b41b9987" />
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/5cc50bfc-967f-4575-88b5-6928240f1e45" />
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/d5c38b1c-90f8-4f7b-9718-2764e6bc21ab" />
-<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/bfff508f-2ce7-42b6-9b23-0b1b3f9ac40f" />
+<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/51f835cf-5088-474c-876c-9126e67fac9b" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/128e2253-df33-48f3-9e9d-ae7cebb85d05" />
+<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/949e7d4a-9dbd-414a-880b-bd4b50e9491a" />
+<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/d223f829-9c40-4722-bf15-02f99381c995" />
+<img width="246" height="148" alt="image" src="https://github.com/user-attachments/assets/5aa68ca7-f41b-4233-9059-fb74fd912498" />
 
 メインウィンドウの「エクスポート」ボタンを押すと上のウィンドウが出ます。
 
@@ -353,4 +344,4 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 
 また、OBSを使用した録画・配信向けのサポートをします。
 
-[OBSに関わる使用方法について詳しくはこちら](https://github.com/kaktuswald/inf-notebook/wiki/Use-with-OBS-2)
+[OBSに関わる使用方法について詳しくはこちら](https://github.com/kaktuswald/inf-notebook/wiki/_Use-with-OBS-2)
