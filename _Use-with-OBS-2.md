@@ -1,10 +1,10 @@
 # OBSでの連携
 
-<img width="986" height="593" alt="image" src="https://github.com/user-attachments/assets/e5802b31-650f-4370-afa7-d199828d9304" />
+<img width="986" height="593" alt="image" src="https://github.com/user-attachments/assets/47803b1d-c74d-46b8-bfb6-e437f1a7b641" />
 
-<img width="986" height="593" alt="image" src="https://github.com/user-attachments/assets/c6ede169-e303-4b1c-992d-90668627b0d3" />
+<img width="986" height="593" alt="image" src="https://github.com/user-attachments/assets/b2a6b3ae-31c6-46bb-9a47-a6b211dcf5d7" />
 
-<img width="986" height="593" alt="image" src="https://github.com/user-attachments/assets/bc49fabf-377d-4111-9fc7-6b4f6779bf01" />
+<img width="986" height="593" alt="image" src="https://github.com/user-attachments/assets/d111e1f2-4592-43d5-999f-26c32fe78584" />
 
 リザルト手帳で出力するファイルをOBSに利用することができます。
 
