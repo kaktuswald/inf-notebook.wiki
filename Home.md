@@ -344,4 +344,4 @@ inf-notebookがINFINITASを見つけると、「INFINITASを見つけました�
 
 また、OBSを使用した録画・配信向けのサポートをします。
 
-[OBSに関わる使用方法について詳しくはこちら](https://github.com/kaktuswald/inf-notebook/wiki/_Use-with-OBS-2)
+[OBSに関わる使用方法について詳しくはこちら](https://github.com/kaktuswald/inf-notebook/wiki/Use-with-OBS)
