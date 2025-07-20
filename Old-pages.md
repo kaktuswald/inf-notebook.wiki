@@ -1,3 +1,13 @@
+[version 0.19.0.0](https://github.com/kaktuswald/inf-notebook/wiki/Home)
+
+[version 0.18.2.0](https://github.com/kaktuswald/inf-notebook/wiki/Home-0.18.2.0)
+
+[version 0.18.1.0](https://github.com/kaktuswald/inf-notebook/wiki/Home-0.18.1.0)
+
+[version 0.17.1.0](https://github.com/kaktuswald/inf-notebook/wiki/Home-0.17.1.0)
+
+[version 0.17.0.0](https://github.com/kaktuswald/inf-notebook/wiki/Home-0.17.0.0)
+
 [version 0.16.0.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.16.0.0)
 
 [version 0.15.2.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.15.2.0)
