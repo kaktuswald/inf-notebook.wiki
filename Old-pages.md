@@ -39,3 +39,7 @@
 [version 0.2.0.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-0.2.0.0)
 
 [version before 0.1.4.0](https://github.com/kaktuswald/inf-notebook/wiki/_Home-before-0.1.4.0)
+
+[連携投稿](https://github.com/kaktuswald/inf-notebook/wiki/_連携投稿)
+
+[連携投稿(サーバ)](https://github.com/kaktuswald/inf-notebook/wiki/_連携投稿(サーバ))
