@@ -44,4 +44,4 @@
 
 【旧】[連携投稿](https://github.com/kaktuswald/inf-notebook/wiki/_連携投稿)
 
-【旧】[連携投稿(サーバ)](https://github.com/kaktuswald/inf-notebook/wiki/_連携投稿(サーバ))
+【旧】[連携投稿(サーバ設定)](https://github.com/kaktuswald/inf-notebook/wiki/_連携投稿(サーバ設定))
