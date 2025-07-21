@@ -1,4 +1,4 @@
-[招待リンク](https://discord.gg/ueQWyCfEAB)
+**>> [招待リンク](https://discord.gg/ueQWyCfEAB) <<**
 
 リザルト手帳交流用のDiscordサーバになります。
 以下のようなことを目的としています。お気軽にお入りください。
