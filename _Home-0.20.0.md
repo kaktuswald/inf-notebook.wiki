@@ -30,10 +30,9 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 <img width="263" height="195" alt="image" src="https://github.com/user-attachments/assets/1f9255fe-4f26-4aba-a9f4-349aee7fb381" />
 
 ## 「DP BATTLE」のプレイモードを追加
-<img width="986" height="593" alt="image" src="https://github.com/user-attachments/assets/c08c1259-1df7-4197-b328-bf2b9d588b86" />
-<img width="1280" height="720" alt="b05e1d4e-3239-46bc-b033-50d492a51da9" src="https://github.com/user-attachments/assets/e234a748-6797-41f1-b797-
-074f520ada6b" />
-<img width="1280" height="720" alt="31ec6b41-9e59-44bf-8205-b6700d7840b5" src="https://github.com/user-attachments/assets/86d2d721-07c0-45b6-81a2-fe0c35095914" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/c08c1259-1df7-4197-b328-bf2b9d588b86" />
+<img width="360" height="180" alt="31ec6b41-9e59-44bf-8205-b6700d7840b5" src="https://github.com/user-attachments/assets/86d2d721-07c0-45b6-81a2-fe0c35095914" />
+<img width="360" height="180" alt="b05e1d4e-3239-46bc-b033-50d492a51da9" src="https://github.com/user-attachments/assets/d026793b-0123-4087-a396-d38d51698d8b" />
 - SPともDPとも区別してリザルトを記録します。
 - exportフォルダにはDP BATTLEのCSVファイルを新しく出力します。
 
@@ -43,15 +42,16 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 ## 長いオプションにも対応
 - これまで「BATTLE,S-RAN/S-RAN,FLIP」のようにオプションが長くなっていた場合は正常に取り込めていませんでした。
-<img width="554" height="952" alt="dc2df29c-7f14-11f0-9363-c8044db6323d" src="https://github.com/user-attachments/assets/383edd1b-735e-4635-99bd-515107e6e3d2" />
+<img width="277" height="476" alt="dc2df29c-7f14-11f0-9363-c8044db6323d" src="https://github.com/user-attachments/assets/383edd1b-735e-4635-99bd-515107e6e3d2" />
 
 ## 「誤認識の通報」ボタン機能の修正
 - 機能しておりませんでした。
 
 ## 画像保存先フォルダの選択ボタンを実装
-<img width="986" height="593" alt="image" src="https://github.com/user-attachments/assets/314350fa-306b-40f5-b859-d91c513739f5" />
+<img width="986" height="296" alt="image" src="https://github.com/user-attachments/assets/314350fa-306b-40f5-b859-d91c513739f5" />
 
 ## 最新リソースファイルをダウンロード中に強制終了した場合に次回以降正常に起動しなくなる不具合を修正
+- 起動直後、バックグラウンドで処理する最新リソースのダウンロードが中断されると、次回以降の起動でエラーが出るようになっていました。
 
 ## 譜面記録の配置オプションごとの記録に新要素を追加
 - F-COMBOとAAAの **同時** を記録している場合は「F-COMBO & AAA」という表示をします。
@@ -63,8 +63,8 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ## CSV出力ファイルのフォーマットを変更
 - 正規配置での記録とS-RANDOM配置での記録の列を追加しました。
 - クリアタイプ・DJレベル・スコア・ミスカウントごとの更新したときの配置オプションの列を追加しました。
-<img width="1410" height="319" alt="image" src="https://github.com/user-attachments/assets/d58fb72f-19d3-4dff-803d-4498f0fd9468" />
-<img width="1095" height="320" alt="image" src="https://github.com/user-attachments/assets/8f9a865e-03af-432d-9d33-5c2cca1ab69a" />
+<img width="705" height="159" alt="image" src="https://github.com/user-attachments/assets/d58fb72f-19d3-4dff-803d-4498f0fd9468" />
+<img width="547" height="159" alt="image" src="https://github.com/user-attachments/assets/8f9a865e-03af-432d-9d33-5c2cca1ab69a" />
 
 ## OBS連携用のHTMLファイルの調整
 - 記録のない譜面を選択したときは前の選択をクリアして「画像なし」を表示します。
@@ -83,13 +83,13 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 - イベントのリストにマウスカーソルを合わせるとイベントの詳細が確認できます。
 - イベント閲覧ウィンドウを開いたときにプレイヤー名設定が「NO NAME」や設定なしの場合はプレイヤー名入力を促します。
 
-<img width="741" height="446" alt="1" src="https://github.com/user-attachments/assets/399e55e2-4f2b-481b-a9b5-1c540595a6dd" />
-<img width="741" height="446" alt="2" src="https://github.com/user-attachments/assets/10790c66-692c-4136-b169-ba6a36303cbe" />
-<img width="1234" height="742" alt="image" src="https://github.com/user-attachments/assets/d49e2886-04d4-4837-90c5-d8ac4a3738ff" />
-<img width="1298" height="734" alt="image" src="https://github.com/user-attachments/assets/1c334510-2ce2-449e-be05-3a18f9118da5" />
-<img width="1228" height="736" alt="image" src="https://github.com/user-attachments/assets/9eb790dd-c083-486a-a1ab-e15258b19cdb" />
-<img width="1234" height="742" alt="image" src="https://github.com/user-attachments/assets/db3136fa-6afc-4a1f-97e3-fc4e49cab56e" />
-<img width="1280" height="720" alt="1" src="https://github.com/user-attachments/assets/a6e5b322-b1e4-40dc-aef3-25cb4c20ca11" />
+<img width="370" height="223" alt="1" src="https://github.com/user-attachments/assets/399e55e2-4f2b-481b-a9b5-1c540595a6dd" />
+<img width="370" height="223" alt="2" src="https://github.com/user-attachments/assets/10790c66-692c-4136-b169-ba6a36303cbe" />
+<img width="720" height="360" alt="image" src="https://github.com/user-attachments/assets/d49e2886-04d4-4837-90c5-d8ac4a3738ff" />
+<img width="720" height="360" alt="image" src="https://github.com/user-attachments/assets/1c334510-2ce2-449e-be05-3a18f9118da5" />
+<img width="720" height="360" alt="image" src="https://github.com/user-attachments/assets/9eb790dd-c083-486a-a1ab-e15258b19cdb" />
+<img width="720" height="360" alt="image" src="https://github.com/user-attachments/assets/db3136fa-6afc-4a1f-97e3-fc4e49cab56e" />
+<img width="720" height="360" alt="1" src="https://github.com/user-attachments/assets/a6e5b322-b1e4-40dc-aef3-25cb4c20ca11" />
 
 ## キャプチャー不可のときのエラーメッセージを追加
 - ゲーム画面をキャプチャーしても真っ黒画像がずっと続く場合はエラーメッセージを表示します。
@@ -100,14 +100,14 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 ## 起動時に画像ファイルの保存先フォルダの有無を確認
 - 画像ファイルの保存先フォルダが存在しない場合はエラーメッセージを表示します。
-<img width="1234" height="742" alt="image" src="https://github.com/user-attachments/assets/e574f868-89af-4324-924b-40d97483d22e" />
+<img width="720" height="360" alt="image" src="https://github.com/user-attachments/assets/e574f868-89af-4324-924b-40d97483d22e" />
 
 ## 設定した画像でライバル欄を隠す機能を実装
 - pngファイルの透過は適用されます。
 - 位置調整や画像の拡大率の設定が可能です。
 - 画像次第でライバル欄のすべてが隠れない場合がありますので十分留意してください。
-<img width="1280" height="720" alt="1" src="https://github.com/user-attachments/assets/070e4265-7f89-465e-b282-39c5a61d1999" />
-<img width="1234" height="742" alt="2" src="https://github.com/user-attachments/assets/801f4771-a0de-4c9d-bd64-6c03191a65ef" />
+<img width="720" height="360" alt="1" src="https://github.com/user-attachments/assets/070e4265-7f89-465e-b282-39c5a61d1999" />
+<img width="720" height="360" alt="2" src="https://github.com/user-attachments/assets/801f4771-a0de-4c9d-bd64-6c03191a65ef" />
 
 ## プレイ速度の変更オプションに対応
 - プレイ速度を変更した記録には、その表示が挿入されます。
