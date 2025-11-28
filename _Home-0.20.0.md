@@ -12,11 +12,16 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 # ☆ 更新内容(バージョン0.20.0.0)
 
-## 「DP BATTLE」のプレイモードを追加
-<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/c08c1259-1df7-4197-b328-bf2b9d588b86" />
+## プレイ速度の変更オプションに対応
+- プレイ速度を変更した記録には、その表示が挿入されます。
+- プレイ速度の変更された記録は、グラフには反映されません。
+<img width="404" height="295" alt="image" src="https://github.com/user-attachments/assets/b1b39ecb-eb0b-4899-b1a3-229de67b5c11" />
+<img width="525" height="200" alt="image" src="https://github.com/user-attachments/assets/72a3129f-c8a1-4e39-beb9-1277956a384b" />
 
+## 「DP BATTLE」のプレイモードを追加
 <img width="320" height="180" alt="31ec6b41-9e59-44bf-8205-b6700d7840b5" src="https://github.com/user-attachments/assets/86d2d721-07c0-45b6-81a2-fe0c35095914" />
 <img width="320" height="180" alt="b05e1d4e-3239-46bc-b033-50d492a51da9" src="https://github.com/user-attachments/assets/d026793b-0123-4087-a396-d38d51698d8b" />
+<img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/c08c1259-1df7-4197-b328-bf2b9d588b86" />
 
 - SPともDPとも区別してリザルトを記録します。
 - exportフォルダにはDP BATTLEのCSVファイルを新しく出力します。
@@ -31,6 +36,13 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 <img width="725" height="159" alt="image" src="https://github.com/user-attachments/assets/d58fb72f-19d3-4dff-803d-4498f0fd9468" />
 <img width="547" height="159" alt="image" src="https://github.com/user-attachments/assets/8f9a865e-03af-432d-9d33-5c2cca1ab69a" />
+
+## 設定した画像でライバル欄を隠す機能を実装
+- pngファイルの透過は適用されます。
+- 位置調整や画像の拡大率の設定が可能です。
+- 画像次第でライバル欄のすべてが隠れない場合がありますので十分留意してください。
+<img width="640" height="360" alt="1" src="https://github.com/user-attachments/assets/070e4265-7f89-465e-b282-39c5a61d1999" />
+<img width="493" height="296" alt="2" src="https://github.com/user-attachments/assets/801f4771-a0de-4c9d-bd64-6c03191a65ef" />
 
 ## イベント機能の調整
 - 開催イベント登録時の入力欄に「開催者」「コメント」「サイトURL」「公開開始日時」を追加
@@ -107,19 +119,6 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ## 起動時に画像ファイルの保存先フォルダの有無を確認
 - 画像ファイルの保存先フォルダが存在しない場合はエラーメッセージを表示します。
 <img width="493" height="296" alt="image" src="https://github.com/user-attachments/assets/e574f868-89af-4324-924b-40d97483d22e" />
-
-## 設定した画像でライバル欄を隠す機能を実装
-- pngファイルの透過は適用されます。
-- 位置調整や画像の拡大率の設定が可能です。
-- 画像次第でライバル欄のすべてが隠れない場合がありますので十分留意してください。
-<img width="640" height="360" alt="1" src="https://github.com/user-attachments/assets/070e4265-7f89-465e-b282-39c5a61d1999" />
-<img width="493" height="296" alt="2" src="https://github.com/user-attachments/assets/801f4771-a0de-4c9d-bd64-6c03191a65ef" />
-
-## プレイ速度の変更オプションに対応
-- プレイ速度を変更した記録には、その表示が挿入されます。
-- プレイ速度の変更された記録は、グラフには反映されません。
-<img width="404" height="295" alt="image" src="https://github.com/user-attachments/assets/b1b39ecb-eb0b-4899-b1a3-229de67b5c11" />
-<img width="525" height="200" alt="image" src="https://github.com/user-attachments/assets/72a3129f-c8a1-4e39-beb9-1277956a384b" />
 
 # ☆ インストール
 ***
