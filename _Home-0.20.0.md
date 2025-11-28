@@ -74,6 +74,47 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 - 表示が「ローディング中」の状態から戻るときに、メインタブを前に表示していたタブに戻るように変更
 - プレイ中に誤って「ローディング中」になってしまう不具合を修正
 
+## イベント機能の調整
+- 開催イベント登録時の入力欄に「開催者」「コメント」「サイトURL」「公開開始日時」を追加
+- 「公開開始日時」はその日時になるまで、イベント閲覧のリストに出ませんし、起動時の通知にも出ません。
+- イベント開催者に送信される参加者のリザルト画像にぼかし加工を入れる設定を削除し、加工されなくしました。
+- その代わりリザルト画像には特殊な加工が入ります。
+- 起動時に参加イベントが終了している場合、その旨をウィンドウで通知します。
+- イベントのリストにマウスカーソルを合わせるとイベントの詳細が確認できます。
+- イベント閲覧ウィンドウを開いたときにプレイヤー名設定が「NO NAME」や設定なしの場合はプレイヤー名入力を促します。
+
+<img width="741" height="446" alt="1" src="https://github.com/user-attachments/assets/399e55e2-4f2b-481b-a9b5-1c540595a6dd" />
+<img width="741" height="446" alt="2" src="https://github.com/user-attachments/assets/10790c66-692c-4136-b169-ba6a36303cbe" />
+<img width="1234" height="742" alt="image" src="https://github.com/user-attachments/assets/d49e2886-04d4-4837-90c5-d8ac4a3738ff" />
+<img width="1298" height="734" alt="image" src="https://github.com/user-attachments/assets/1c334510-2ce2-449e-be05-3a18f9118da5" />
+<img width="1228" height="736" alt="image" src="https://github.com/user-attachments/assets/9eb790dd-c083-486a-a1ab-e15258b19cdb" />
+<img width="1234" height="742" alt="image" src="https://github.com/user-attachments/assets/db3136fa-6afc-4a1f-97e3-fc4e49cab56e" />
+<img width="1280" height="720" alt="1" src="https://github.com/user-attachments/assets/a6e5b322-b1e4-40dc-aef3-25cb4c20ca11" />
+
+## キャプチャー不可のときのエラーメッセージを追加
+- ゲーム画面をキャプチャーしても真っ黒画像がずっと続く場合はエラーメッセージを表示します。
+<img width="1234" height="742" alt="image" src="https://github.com/user-attachments/assets/e04b8e5e-fd3e-43b2-a7bc-2092d282a7d8" />
+
+> [!TIP]
+> ゲーム実行ファイルの「全画面表示の最適化を無効にする」が有効になっている場合の対策として盛り込みました。
+
+## 起動時に画像ファイルの保存先フォルダの有無を確認
+- 画像ファイルの保存先フォルダが存在しない場合はエラーメッセージを表示します。
+<img width="1234" height="742" alt="image" src="https://github.com/user-attachments/assets/e574f868-89af-4324-924b-40d97483d22e" />
+
+## 設定した画像でライバル欄を隠す機能を実装
+- pngファイルの透過は適用されます。
+- 位置調整や画像の拡大率の設定が可能です。
+- 画像次第でライバル欄のすべてが隠れない場合がありますので十分留意してください。
+<img width="1280" height="720" alt="1" src="https://github.com/user-attachments/assets/070e4265-7f89-465e-b282-39c5a61d1999" />
+<img width="1234" height="742" alt="2" src="https://github.com/user-attachments/assets/801f4771-a0de-4c9d-bd64-6c03191a65ef" />
+
+## プレイ速度の変更オプションに対応
+- プレイ速度を変更した記録には、その表示が挿入されます。
+- プレイ速度の変更された記録は、グラフには反映されません。
+<img width="404" height="295" alt="image" src="https://github.com/user-attachments/assets/b1b39ecb-eb0b-4899-b1a3-229de67b5c11" />
+<img width="525" height="200" alt="image" src="https://github.com/user-attachments/assets/72a3129f-c8a1-4e39-beb9-1277956a384b" />
+
 # ☆ インストール
 ***
 **>> [inf-notebook-installer1.0.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook1.0.0.0.zip) <<**
