@@ -28,19 +28,24 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 もしレイアウトがおかしくなった場合はウィンドウ上部にある「レイアウトのリセット」ボタンを押してください。
 
 ## アーケードのCSVデータの読み込みを実装
-<img width="468" height="314" alt="image" src="https://github.com/user-attachments/assets/0812dd96-d2eb-4e6c-af21-7f416a0af467" />
+<img width="457" height="369" alt="image" src="https://github.com/user-attachments/assets/2930d7fd-f006-4382-940c-fcb1b3eeea5e" />
 
-1. アーケードのプレイデータCSVダウンロードのページを開いて、クリップボードにコピーします(プレミアムコース加入が必要)。
-- 方法1: 枠内のどこかを右クリックして「すべて選択」==>もう一度右クリックして「コピー」
-- 方法2: 枠内のどこかをクリックして選択状態にして「Ctrl+A」==>「Ctrl+C」
+1. アーケードのプレイデータCSVダウンロードのページを開きます(プレミアムコース加入が必要)。
+
+2. クリップボードにコピーするかファイルに保存します。
+- クリップボードにコピー1: 枠内のどこかを右クリックして「すべて選択」==>もう一度右クリックして「コピー」
+- クリップボードにコピー2: 枠内のどこかをクリックして選択状態にして「Ctrl+A」==>「Ctrl+C」
+- ファイルに保存: ダウンロードのボタンを押す
 
 <img width="440" height="110" alt="image" src="https://github.com/user-attachments/assets/21d9d6fa-b150-4127-874d-69b4476fccab" />
 
-2. コントロールタブの「アーケードのCSVをインポート」を押します。
+3. コントロールタブの「アーケードのCSVをインポート」を押します。
 
-<img width="621" height="93" alt="image" src="https://github.com/user-attachments/assets/7e8b0836-bfe6-470e-a976-1392ee3f730a" />
+<img width="511" height="105" alt="image" src="https://github.com/user-attachments/assets/518a73bd-3194-4865-b3d6-11562d879646" />
 
-3. 「OK」を押します。SPかDPかは、インポート時に内部で判別します。
+4. 「クリップボードから」か「ファイルを選択する」を押します。SPかDPかは、インポート時に内部で判別します。
+- クリップボードにコピーしている場合は「クリップボードから」を押してください
+- ダウンロードしている場合は「ファイルを選択する」を押してください
 
 ## タブの追加
 
