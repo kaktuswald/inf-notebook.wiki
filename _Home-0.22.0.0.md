@@ -31,13 +31,16 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ## 自分の名前にフィルターを適用しない設定を追加
 <img width="563" height="187" alt="image" src="https://github.com/user-attachments/assets/910b5a8f-8838-43fd-88da-ebfc918ce1bb" />
 <img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/a67d5430-1f0c-4755-b4e8-0cb1d2fc9c92" />
-<img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/4d719d26-9413-490a-8f91-0f8639863081" />
 
 ## リザルトのレーダーの認識を実装
 - 画像の赤枠の部分を認識します
-- ノーツレーダー表示のときはライバル欄のぼかし処理が誤って入らないようになりました
 - この画像認識を使用して、ノーツレーダーデータを収集する場合があります
 <img width="271" height="465" alt="image" src="https://github.com/user-attachments/assets/9a94f90e-232a-4222-9ea7-27e9a0363965" />
+
+- ノーツレーダー表示のときはライバル欄のぼかし処理が誤って入らないようになりました
+<img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/4d719d26-9413-490a-8f91-0f8639863081" />
+
+
 
 ## リザルト詳細のタブにALL-SCR,REGUL-SPEED使用表示を追加
 <img width="415" height="200" alt="image" src="https://github.com/user-attachments/assets/d21f3fc0-10a6-4c22-aa6b-776cc81db9aa" />
