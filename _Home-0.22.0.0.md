@@ -22,6 +22,12 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 <img width="408" height="87" alt="image" src="https://github.com/user-attachments/assets/92906b30-824c-410f-9e42-52488cb21609" />
 <img width="308" height="144" alt="image" src="https://github.com/user-attachments/assets/1cb00ce5-35e3-48ed-b2a0-21dc50995c3d" />
 
+## スマートフォン等の別デバイスからメモを編集できる機能の追加
+<img width="552" height="125" alt="image" src="https://github.com/user-attachments/assets/6b6f5ead-d96e-4f4d-8790-5c858c39de36" />
+
+- メモのタブに表示されるQRコードをデバイスのカメラで読み取り、ページを開いてください
+- デバイスがリザルト手帳起動PCと同一のネットワークに接続されている必要があります
+
 ## 自分の名前にフィルターを適用しない設定を追加
 <img width="563" height="187" alt="image" src="https://github.com/user-attachments/assets/910b5a8f-8838-43fd-88da-ebfc918ce1bb" />
 <img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/a67d5430-1f0c-4755-b4e8-0cb1d2fc9c92" />
