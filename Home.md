@@ -4,7 +4,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 ***
 
-**>> [inf-notebook-installer1.0.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook-installer1.0.0.0.zip) <<**
+**>> [inf-notebook-installer2.0.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook-installer2.0.0.0.zip) <<**
 
 **>> [最新リリース](https://github.com/kaktuswald/inf-notebook/releases/latest) <<**
 
