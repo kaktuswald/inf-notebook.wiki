@@ -73,6 +73,8 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ## グラフにH-RAN,ALL-SCR,REGUL-SPEEDを使用したリザルトが反映される不具合の修正
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/bce588a3-5db8-41e7-b6f7-ef4295d7193d" />
 
+## エクスポートウィンドウを開いたときにエラーが出る場合のある不具合を修正
+
 # ☆ インストール
 ***
 **>> [inf-notebook-installer2.0.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook2.0.0.0.zip) <<**
