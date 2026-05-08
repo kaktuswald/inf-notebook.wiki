@@ -10,6 +10,12 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 ***
 
+# ☆ 更新内容(バージョン0.22.1.0)
+## 起動してもすぐに落ちてしまう不具合の修正
+
+## 取得した最新バージョン番号の表示を追加
+<img width="319" height="117" alt="image" src="https://github.com/user-attachments/assets/e6c21001-531c-4067-81b4-f589ebf6800b" />
+
 # ☆ 更新内容(バージョン0.22.0.0)
 ## Rootage・HEROIC VERSEのリザルトに対応
 
