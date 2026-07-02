@@ -49,8 +49,6 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 - ノーツレーダー表示のときはライバル欄のぼかし処理が誤って入らないようになりました
 <img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/4d719d26-9413-490a-8f91-0f8639863081" />
 
-
-
 ## リザルト詳細のタブにALL-SCR,REGUL-SPEED使用表示を追加
 <img width="415" height="200" alt="image" src="https://github.com/user-attachments/assets/d21f3fc0-10a6-4c22-aa6b-776cc81db9aa" />
 <img width="437" height="203" alt="image" src="https://github.com/user-attachments/assets/b4d9b586-753e-49c2-bf9c-403159e82725" />
@@ -86,7 +84,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 # ☆ インストール
 ***
-**>> [inf-notebook-installer2.0.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook2.0.0.0.zip) <<**
+**>> [inf-notebook-installer2.0.0.0.zip](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook-installer2.0.0.0.zip) <<**
 
 圧縮ファイルを解凍して、infnotebook_installer.exeを実行してください。
 
