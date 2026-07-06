@@ -11,16 +11,6 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ***
 
 # ☆ 更新内容(バージョン0.23.0.0)
-## グラフの描画を調整
-全ての記録に線を引くのではなく、自己ベスト記録の更新に線を引くようにしました。
-
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/f65a9d43-3752-45b2-8bf5-7b16b1bf41ee" />
-
-**旧グラフ**
-
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/96f504d0-ca20-44f0-b81d-51089004a894" />
-
-**新グラフ**
 
 ## 新しい画面キャプチャー方法を追加
 
@@ -38,6 +28,17 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 従来のキャプチャー方法です。デフォルト設定です。
 
+## グラフの描画を調整
+全ての記録に線を引くのではなく、自己ベスト記録の更新に線を引くようにしました。
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/f65a9d43-3752-45b2-8bf5-7b16b1bf41ee" />
+
+**旧グラフ**
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/96f504d0-ca20-44f0-b81d-51089004a894" />
+
+**新グラフ**
+
 ## アーケードのCSVをバージョン別にインポート
 
 各バージョンのCSVをそれぞれインポートできます。アーケード記録のタブにて、記録を更新したバージョンと記録の推移を表示します。
@@ -50,39 +51,13 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 **インポート画面**
 
-## 譜面の記録などの表示がクリアされない不具合の修正
-
-検索タブで存在しない譜面を選択した際の不具合です。
-
-## 報告・問い合わせフォームを追加
-
-不具合報告・譜面データ修正要請・要望・質問など、連絡できます。
-
-<img width="638" height="339" alt="image" src="https://github.com/user-attachments/assets/a2698e2e-66c0-4fe4-95a3-0f7b3a3b5501" />
-
-最大10MBまでファイルを添付することができます。また、リザルト手帳の出力するログファイルを自動で添付します。
-
-## 設定画面のGoogle連携の文言を変更
-
-<img width="458" height="80" alt="image" src="https://github.com/user-attachments/assets/d71757e2-0926-480c-a184-1c359de496c9" />
-
-赤枠で囲んだ部分を追加しています。
-
 ## 譜面プレイ記録にBPIを追加
 
 <img width="480" height="205" alt="image" src="https://github.com/user-attachments/assets/bd0ac469-5014-4fe9-82d5-f4f46db864c3" />
 
 **譜面プレイ記録**
 
-[BPIM2](https://bpi2.poyashi.me/)が対応している譜面のみ計算して表示します。(**ACにある譜面のレベル11・12**)
-
-## exportフォルダの出力CSVに列を追加
-
-ノーツ数とノーツレーダー属性の列を追加しました。
-
-<img width="894" height="329" alt="image" src="https://github.com/user-attachments/assets/35f2cb26-b86f-4d02-9d0b-1a73cbc6edda" />
-
-現状、データ不足で値がない譜面もあります。
+[BPIM2](https://bpi2.poyashi.me/)(皆伝基準のスコア指標値)が対応している譜面のみ計算して表示します。(**ACにある譜面のレベル11・12**)
 
 ## DEEPER連携
 
@@ -92,19 +67,45 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 **譜面データ**
 
+## exportフォルダの出力CSVに列を追加
+
+ノーツ数とノーツレーダー属性の列を追加しました。
+
+<img width="894" height="329" alt="image" src="https://github.com/user-attachments/assets/35f2cb26-b86f-4d02-9d0b-1a73cbc6edda" />
+
+現状、データ不足で値がない譜面もあります。
+
+## 報告・問い合わせフォームを追加
+
+不具合報告・譜面データ修正要請・要望・質問など、連絡できます。
+
+<img width="638" height="339" alt="image" src="https://github.com/user-attachments/assets/a2698e2e-66c0-4fe4-95a3-0f7b3a3b5501" />
+
+最大10MBまでファイルを添付することができます。また、リザルト手帳の出力するログファイルを自動で添付します。
+
+赤枠で囲んだ部分を追加しています。
+
+## ウィンドウを閉じてから終了処理が完了するまでの間の表示メッセージを追加
+
+<img width="346" height="147" alt="image" src="https://github.com/user-attachments/assets/84e2c943-818d-4769-8772-0713be024c95" />
+
 ## Special Thanksのボタンを追加
 
 ボタンを押すと連携させていただいているページ・サイト等のリンクを表示します。
 
 <img width="396" height="227" alt="image" src="https://github.com/user-attachments/assets/74c1fbdc-84e8-40c1-ba7c-a0edf403af5f" />
 
+## 設定画面のGoogle連携の文言を変更
+
+<img width="458" height="80" alt="image" src="https://github.com/user-attachments/assets/d71757e2-0926-480c-a184-1c359de496c9" />
+
 ## 起動時に「起動に失敗しました。」と表示される場合のある不具合を修正
 
 起動・終了処理を大幅に見直しました。
 
-## ウィンドウを閉じてから終了処理が完了するまでの間の表示メッセージを追加
+## 譜面の記録などの表示がクリアされない不具合の修正
 
-<img width="346" height="147" alt="image" src="https://github.com/user-attachments/assets/84e2c943-818d-4769-8772-0713be024c95" />
+検索タブで存在しない譜面を選択した際の不具合です。
 
 # ☆ インストール
 ***
