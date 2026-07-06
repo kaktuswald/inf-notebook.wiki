@@ -51,13 +51,13 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 **インポート画面**
 
-## 譜面プレイ記録にBPIを追加
+## 譜面プレイ記録のタブに、BPIを追加
+
+[BPIM2](https://bpi2.poyashi.me/)(皆伝基準のスコア指標値)が対応している譜面のみ計算して表示します。(**ACにある譜面のレベル11・12**)
 
 <img width="480" height="205" alt="image" src="https://github.com/user-attachments/assets/bd0ac469-5014-4fe9-82d5-f4f46db864c3" />
 
 **譜面プレイ記録**
-
-[BPIM2](https://bpi2.poyashi.me/)(皆伝基準のスコア指標値)が対応している譜面のみ計算して表示します。(**ACにある譜面のレベル11・12**)
 
 ## DEEPER連携
 
