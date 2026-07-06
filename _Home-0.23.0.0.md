@@ -45,7 +45,7 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 <img width="398" height="258" alt="image" src="https://github.com/user-attachments/assets/fd9f7cbd-8043-4b4c-adbb-0280db71530d" />
 
-**アーケード記録タブ**
+**アーケード記録**
 
 <img width="372" height="143" alt="image" src="https://github.com/user-attachments/assets/cc5eb560-a451-4b09-b0ad-dd0c6a019877" />
 
