@@ -4,18 +4,18 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 ***
 
-**>> [inf-notebook-installer3.0.0.1.exe](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook-installer3.0.0.1.exe) <<**
+**>> [inf-notebook-installer3.0.1.0.exe](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook-installer3.0.1.0.exe) <<**
 
 **>> [最新リリース](https://github.com/kaktuswald/inf-notebook/releases/latest) <<**
 
 ***
 
-# ☆ 更新内容(バージョン0.23.1.0)
+# ☆ 更新内容(バージョン0.23.1.1)
 
 ## 起動してもすぐ終了してしまう不具合の修正
 
-## インストーラバージョン3.0.0.1のリリース
-[inf-notebook-installer3.0.0.1.exe](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook-installer3.0.0.1.exe)
+## インストーラバージョン3.0.1.0のリリース
+[inf-notebook-installer3.0.1.0.exe](https://github.com/kaktuswald/inf-notebook/releases/latest/download/inf-notebook-installer3.0.1.0.exe)
 - インストールの完了で自動的に終了するチェックボックスを追加しました
 
 <img width="578" height="313" alt="image" src="https://github.com/user-attachments/assets/d7691b01-d45a-4a80-a5cb-737a2bc9bec3" />
@@ -23,8 +23,8 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 ## 単体インストーラのリリース
 ターゲットのバージョンをインストールする用のインストーラを新しく追加しました
 
-[inf-notebook-v0.23.1.0-installer-standalone.exe](https://github.com/kaktuswald/inf-notebook/releases/download/v0.23.1.0/inf-notebook-v0.23.1.0-installer-standalone.exe) 
-- 実行するとバージョン0.23.1.0がインストールされます
+[inf-notebook-v0.23.1.1-installer-standalone.exe](https://github.com/kaktuswald/inf-notebook/releases/download/v0.23.1.1/inf-notebook-v0.23.1.1-installer-standalone.exe) 
+- 実行するとバージョン0.23.1.1がインストールされます
 
 # ☆ 更新内容(バージョン0.23.0.0)
 
