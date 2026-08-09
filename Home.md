@@ -10,6 +10,20 @@ beatmaniaIIDX INFINITASのリザルト画像を取得して、スコアなどを
 
 ***
 
+# ☆ 更新内容(バージョン0.23.2.0)
+
+## プレイ記録タブの使用オプション表示に「FLIP,A-SCR,LEGACY」の表示を追加
+
+<img width="504" height="209" alt="image" src="https://github.com/user-attachments/assets/23f209d0-7d68-464f-b9e4-a9954e90fbd3" />
+
+タイムスタンプとオプションの表示位置が入れ替わりました。
+
+## リザルト詳細タブのオプション欄が正規だったときの表記を変更
+
+<img width="343" height="187" alt="image" src="https://github.com/user-attachments/assets/456fea0d-e1de-4b61-990f-5ed32ecc04dd" />
+
+正規のときは「--------」になります。プレイ記録タブの使用オプションと同じ表記に統一しました。
+
 # ☆ 更新内容(バージョン0.23.1.1)
 
 ## 起動してもすぐ終了してしまう不具合の修正
